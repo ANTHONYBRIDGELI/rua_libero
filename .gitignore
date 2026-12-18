@@ -1,0 +1,25 @@
+# --- Large / generated / private directories (not tracked) ---
+AGENTS.md
+docs/
+output/
+datasets/
+genesis-world/
+models/
+
+# --- Ignore all hidden files and directories (any depth) ---
+.*
+!.gitignore
+
+# --- Python bytecode / cache ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Downloadable / unmodified third-party assets (restored by scripts/setup/restore_assets.py) ---
+assets/libero_assets/
+assets/libero_bddl/
+assets/libero_source_assets/
+assets/objects/
+assets/ur5e_2f85/meshes/*.obj
+assets/ur5e_2f85/meshes/*.stl
+assets/ur5e_2f85/robotiq_2f85_assets/

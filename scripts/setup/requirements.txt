@@ -1,0 +1,14 @@
+# DeepSeek RUA runtime dependencies
+# Genesis 1.5.0 itself is installed via `pip install -e genesis-world` in setup_env.sh;
+# the list below covers the evaluation, vision, and data tooling in this repository.
+torch>=2.5
+mujoco>=3.2.5
+numpy>=1.26.4
+scipy>=1.11
+Pillow>=11.0
+PyYAML>=6.0
+h5py>=3.10
+requests>=2.31
+opencv-python>=4.8
+imageio>=2.34
+imageio-ffmpeg>=0.4.9

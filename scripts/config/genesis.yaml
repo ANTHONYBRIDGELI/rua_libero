@@ -1,0 +1,262 @@
+# =============================================================================
+# Genesis 仿真 / 数据重录 配置
+# -----------------------------------------------------------------------------
+# 本文件是 scripts/genesis/ 下所有脚本的唯一配置入口。
+# 所有路径都相对于项目根目录。
+# =============================================================================
+
+paths:
+  # Genesis 1.5.0 源码目录。必须显式插到 sys.path 最前面,
+  # 否则环境里那个指向不存在目录的 editable 安装会让 `import genesis` 解析到错误的包。
+  genesis_src: genesis-world
+  # UR5e + Robotiq 2F-85 的 MJCF(6 臂 + 2 指 = 8 DOF,带 tcp link)
+  robot_xml: assets/ur5e_2f85/robot.xml
+  # LIBERO 物体资产目录(每个物体一个子目录)
+  objects_dir: assets/objects
+  # LIBERO 原始 HDF5 目录
+  libero_data_dir: assets/libero_object
+  # 任务元数据(由 scripts/genesis/task_spec.py 从 HDF5 的 model_file 自动生成)
+  task_info: assets/libero_object/task_info.json
+  # 打补丁后的物体 MJCF 缓存
+  mjcf_cache: output/.genesis_cache/mjcf
+  # 单 demo 调试输出(对比图 / mp4 / report.md)
+  debug_out: output/debug/genesis_replay
+  # 批量录制的 npz 输出目录(每个 episode 一个 .npz)
+  raw_out: datasets/raw/libero_object_ur5e
+
+# -----------------------------------------------------------------------------
+# GPU 资源(硬约束:任何 GPU 任务启动前都要先做显存检查)
+# -----------------------------------------------------------------------------
+gpu:
+  # 只用 0 号卡。1 号卡上已有别的训练任务,绝对不要碰。
+  device_index: 0
+  # Genesis 后端:gpu / cpu
+  backend: gpu
+  # 启动前要求的最小空闲显存(GB)。不足时只等待/退避,绝不干预其它进程。
+  min_free_gb: 20.0
+  # 显存不足时最多等待多少秒(0 = 不等待,直接报错)
+  max_wait_seconds: 0
+  poll_seconds: 60
+
+# -----------------------------------------------------------------------------
+# 任务
+# -----------------------------------------------------------------------------
+task:
+  # 任务名(同时也是 HDF5 文件名去掉 _demo.hdf5)
+  name: pick_up_the_alphabet_soup_and_place_it_in_the_basket
+  # 要回放的 demo
+  demo: demo_0
+  # 生产录制时只加载"任务目标物体 + 总是需要的物体",减少 entity 数量;
+  # debug 对比图需要看到全部物体,所以 debug 路径会强制加载全部。
+  only_task_objects: true
+  always_include_objects: [basket]
+  # 从任务名推断目标物体的规则:去掉 "pick_up_the_" 前缀 / " 和把...放..." 后缀
+  target_object: alphabet_soup
+
+# -----------------------------------------------------------------------------
+# 场景
+# -----------------------------------------------------------------------------
+scene:
+  # 注意:LIBERO 的 libero_object 任务用的是 **Libero_Floor_Manipulation**
+  # (见 HDF5 的 data.attrs['env_name']),物体是放在 **地板** 上而不是桌面,
+  # 机器人基座也直接坐在地板上(z=0)。原始 MuJoCo 模型里只有一张
+  # <geom name="floor" type="plane"/> 平面,没有任何桌子。
+  # 因此这里默认用 plane 作为地面;若要改成"桌面"场景,把 type 换成 box 并设置
+  # height / size 即可(同时要相应抬高机器人基座)。
+  ground:
+    type: plane          # plane | box
+    z: 0.0
+    size: [3.0, 3.0]     # plane 的半边长(米)
+    color: [0.72, 0.70, 0.67, 1.0]
+  robot:
+    # UR5e 基座在世界系里的位置。LIBERO 的 Panda 基座在 (-0.6, 0, 0),
+    # 这里让 UR5e 占用同一个位置,保证可达范围与原任务一致。
+    base_pos: [-0.6, 0.0, 0.0]
+    base_quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    # 把 UR5e 抬离地面多少米(避免基座网格穿地);0 表示不抬
+    base_z_offset: 0.0
+    # 夹爪模型:
+    #   full   = 完整 Robotiq 2F-85 4-bar 连杆 robot_full.xml（14 DOF，
+    #            真实指垫碰撞，TCP 标定在闭合指垫中心；默认）
+    #   simple = 简化 slide-finger robot.xml（8 DOF，兼容早期对比结果）
+    gripper_mode: full
+  gravity: [0.0, 0.0, -9.81]
+  # 回放时把重力设为 0 并直接 set qpos,避免物理漂移;
+  # 评估/训练时再把 gravity 改回 -9.81。
+  replay_zero_gravity: true
+  sim:
+    dt: 0.005
+    substeps: 2
+    iterations: 10
+  # 渲染外观。原始 LIBERO(robosuite)用的是 headlight(全 0)+ ambient 0.3 的
+  # 平光,两盏方向光都 castshadow="false",所以画面里几乎没有硬阴影。
+  vis:
+    ambient_light: [0.35, 0.35, 0.35]
+    background_color: [0.05, 0.06, 0.08]
+    shadow: false
+    lights:
+      - dir: [-0.5, -0.2, -1.0]
+        color: [1.0, 1.0, 1.0]
+        intensity: 2.0
+      - dir: [0.6, 0.4, -0.8]
+        color: [1.0, 1.0, 1.0]
+        intensity: 1.0
+  # 是否对 Genesis 渲染结果做上下翻转。
+  #
+  # 实测(合成球体 + 像素 MAE,见 output/debug/genesis_replay/report.md):
+  #   * Genesis camera.render() 与 mujoco.Renderer.render() 都已是 **row0 在顶部**
+  #     (正立),两者无需翻转即可直接比较;
+  #   * 只有 HDF5 里存的 LIBERO 原始图是 OpenGL 约定(上下颠倒),
+  #     仓库解码脚本 decode_libero_hdf5.py 用 FLIP_TOP_BOTTOM 把它翻正。
+  # 所以这里保持 false;原始存图在写对比图时单独 np.flipud。
+  flip_vertical_for_mujoco: false
+
+# -----------------------------------------------------------------------------
+# 相机
+# -----------------------------------------------------------------------------
+cameras:
+  # 场景相机:位姿直接取自 LIBERO model_file 里的 <camera name="agentview">。
+  agentview:
+    source: model_file      # model_file | manual
+    name: agentview
+    pos: [0.896577, 5.21618e-07, 0.65]
+    quat_wxyz: [0.618217, 0.343231, 0.343231, 0.618218]
+    fovy: 45.0
+    res: [512, 512]
+  # 腕部相机:LIBERO 里是挂在 Panda 手上的 robot0_eye_in_hand,
+  # 相对 **Panda 手爪坐标系 robot0_right_hand** 的位姿为
+  #   pos = (0.05, 0, 0), quat(wxyz) = (0, 0.707107, 0.707107, 0), fovy = 75
+  #
+  # UR5e 侧要把同样的**世界系**视线搬到 2F-85 上。两个夹爪坐标系的关系(推导):
+  #   * Panda: 掌面系 gripper0_right_gripper 的 z = 接近方向、x = 两指分开方向;
+  #             手掌系相对 leftfinger 系旋转 -90°(绕 z)。
+  #             相机在手掌系里的位置 = Rz(+90) @ (0.05,0,0) = (0, 0.05, 0)。
+  #   * 2F-85: base_robotiq_2f85 的 z = 接近方向、y = 两指分开方向,
+  #             相对手掌系旋转 +90°(绕 z)。
+  #   * Panda 的 EE 点(gripper0_eef, 掌前 0.097 m)与 2F-85 的 TCP 对齐,
+  #     因此 2F-85 夹爪原点相对 TCP 在 -z 方向 0.14942 m,
+  #     而手掌原点相对 EE 在 -z 方向 0.097 m,
+  #     两者相差 0.05242 m —— 这就是下面 pos 的 z 分量。
+  #   验证:该位姿下 Genesis 腕部相机世界位置 = (-0.08064, -0.03246, 0.35572),
+  #         与 MuJoCo 里 robot0_eye_in_hand 的世界位置 (-0.08054, -0.03270, 0.35571)
+  #         一致(误差 < 0.3 mm)。
+  wrist:
+    source: model_file
+    name: robot0_eye_in_hand
+    pos: [0.05, 0.0, 0.05242]
+    quat_wxyz: [0.0, 0.707107, 0.707107, 0.0]
+    fovy: 75.0
+    res: [512, 512]
+    # 挂在 UR5e 的哪个 link 上
+    attach_link: base_robotiq_2f85
+  # 固定侧视相机：从 +x 方向近距离看瓶子和两指，专门用于诊断接触高度/是否夹空。
+  side:
+    pos: [0.25, -0.24, 0.12]
+    lookat: [-0.12, -0.24, 0.08]
+    fovy: 35.0
+    res: [512, 512]
+  # 近距离正面相机：从 -y 方向看 x-z 平面，专门看物体沿 x 被挤出的位移。
+  front:
+    pos: [-0.12, -0.55, 0.10]
+    lookat: [-0.12, -0.24, 0.06]
+    fovy: 30.0
+    res: [512, 512]
+
+# -----------------------------------------------------------------------------
+# 坐标系 / 标定
+# -----------------------------------------------------------------------------
+alignment:
+  # Panda EE 坐标系 -> UR5e TCP 坐标系的固定旋转。
+  #
+  # 实测(见 output/debug/genesis_replay/report.md):
+  #   * LIBERO 的 obs/ee_ori 精确等于 MuJoCo 里 gripper0_leftfinger body 的朝向,
+  #     即 z = 夹爪接近方向、y = 两指分开的方向、且 +y 侧的那根手指向 +y 张开;
+  #   * UR5e 的 tcp site 同样满足 z = 接近方向、y = 两指分开方向、+y 侧的 pad 向 +y 张开。
+  # 两者轴含义完全一致,所以固定旋转就是单位阵(这里写成矩阵便于显式配置/微调)。
+  panda_ee_to_ur5e_tcp:
+    rot: [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+    # Panda EE 原点(gripper0_eef)与真实指尖有约 11.4 mm 偏差:
+    #   * Panda FK 显示 gripper0_finger_joint*_tip 在 gripper0_eef 的 **局部 +z** 方向 11.4 mm;
+    #   * UR5e 的 tcp site 已经位于真实指尖(2F-85 pad 接触点),所以录制时必须把
+    #     Panda EE 目标沿 approach 方向补 11.4 mm,否则 UR5e 指尖会比源 demo 高 11.4 mm。
+    #   * 该偏移在 ik_bridge.Alignment.panda_ee_to_ur5e_tcp 里以
+    #     T_world_ur5e_tcp = T_world_panda_ee @ T(rot=D, trans=position_offset) 应用,
+    #     因此这里填的是 **Panda EE 局部系** 的 [x, y, z](单位:米)。
+    #     Panda EE 的局部 +z 就是接近方向(垂直下抓时在世界系朝下)。
+    #   * 注意:本键必须嵌套在 panda_ee_to_ur5e_tcp 下,ik_bridge.from_config
+    #     只从这里读取 position_offset;放到 alignment 同级会静默失效。
+    # 诊断依据:output/reports/offset_rerecord_train.md、output/debug/_probe_v2_panda_tcp_offset.py。
+    position_offset: [0.0, 0.0, 0.0114]
+
+# -----------------------------------------------------------------------------
+# 夹爪
+# -----------------------------------------------------------------------------
+gripper:
+  # Panda 手指 qpos 与 2F-85 手指 qpos 的换算:
+  #   Panda  指尖间距 = 0.011 + 2 * |q_panda|      (q_panda ∈ [0, 0.04])
+  #   2F-85  指尖间距 = 0.0132 + 2 * q_2f85        (q_2f85  ∈ [0, 0.0425])
+  # 所以 q_2f85 = q_panda + (0.011 - 0.0132) / 2
+  panda_rest_gap: 0.011
+  ur5e_rest_gap: 0.0132
+  # q_2f85 = |q_panda| * gain + offset
+  gain: 1.0
+  offset: -0.0011
+  # 夹爪开合的二值化阈值(用于 action 里的 0/1),仅供参考
+  open_threshold: 0.035
+
+# -----------------------------------------------------------------------------
+# IK
+# -----------------------------------------------------------------------------
+ik:
+  # CPU 精确 IK(MuJoCo + scipy),用于单 demo 校验
+  cpu:
+    enabled: true
+    # 位置/姿态容差
+    pos_tol: 1.0e-6
+    rot_tol: 1.0e-6
+    # 失败时用上一帧解 warm start 重试的次数
+    warm_start_retries: 2
+  # Genesis GPU 批量 IK,用于全量录制
+  gpu:
+    enabled: true
+    max_samples: 20
+    max_solver_iters: 20
+    pos_tol: 5.0e-4
+    rot_tol: 5.0e-3
+    damping: 0.01
+    respect_joint_limit: true
+
+# -----------------------------------------------------------------------------
+# 单 demo 调试回放
+# -----------------------------------------------------------------------------
+replay:
+  # 渲染分辨率
+  res: [512, 512]
+  # 抽帧间隔(1 = 全部帧)。demo_0 有 148 帧(20Hz 录的是 10Hz 的一半步长 0.05s)
+  frame_stride: 1
+  # 至少要渲染的帧数
+  min_frames: 5
+  # 是否额外输出 mp4 / gif
+  make_video: true
+  video_fps: 10
+  make_gif: true
+  # 是否渲染"原始 LIBERO 图像 vs Genesis 渲染"的并排对比图
+  make_comparison: true
+  # 对比图输出子目录。用 compare_fixed/ 保留旧的 compare/ 作为 debug 记录。
+  compare_dir: compare_fixed
+
+# -----------------------------------------------------------------------------
+# 批量录制(全量重录)
+# -----------------------------------------------------------------------------
+batch:
+  # 并行环境数。显存不够就调小。
+  n_envs: 32
+  # 每次渲染的帧数(只是日志用,实际是逐帧渲染)
+  max_steps: 100000
+  # 每个 episode 存一个压缩 npz,不存 PNG
+  save_npz: true
+  npz_compress: true
+  # 相机名 -> npz 里的键名
+  camera_keys:
+    agentview: agentview
+    wrist: eye_in_hand

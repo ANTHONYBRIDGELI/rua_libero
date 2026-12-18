@@ -1,0 +1,66 @@
+# LIBERO-Object 静态可标定几何/相机参数（非物体真值，非特权观测参考）
+suite: libero_object
+calibration_note: Static physically-measurable calibration (camera calibration, hand-eye
+  mount, gripper geometry, floor plane). Contains NO object/task ground truth.
+scene_support_plane_z_m: 0.0
+image_resolution_px: 256
+agentview:
+  fovy_deg: 45.0
+  pos_world_m:
+  - 0.8966
+  - 0.0
+  - 0.65
+  image_right_world:
+  - -0.0
+  - 1.0
+  - 0.0
+  image_up_world:
+  - -0.5288
+  - -0.0
+  - 0.8488
+  view_dir_world:
+  - -0.8488
+  - -0.0
+  - -0.5288
+  focal_px_at_256: 309.02
+  pixel_axes_note: world +y = image RIGHT; world +z = up; world +x points toward viewer/camera
+    (down in image)
+wrist_eye_in_hand:
+  fovy_deg: 75.0
+  pos_world_m:
+  - -0.083
+  - -0.0268
+  - 0.356
+  image_right_world:
+  - -0.0274
+  - -0.9996
+  - 0.006
+  image_up_world:
+  - 0.9988
+  - -0.0276
+  - -0.0414
+  view_dir_world:
+  - -0.0415
+  - -0.0048
+  - -0.9991
+  focal_px_at_256: 166.81
+  mount_offset_from_tcp_world_topdown_m:
+  - 0.054
+  - -0.0009
+  - 0.0948
+  pixel_axes_note: 'gripper is always top-down: image RIGHT = world -y, image UP =
+    world +x, optical axis/view = world -z (straight down)'
+  depth_camera: same viewpoint/intrinsics as wrist RGB; linear optical-axis depth
+    in meters; sense_depth() returns 9x9 height matrix; unproject_pixel() converts
+    an image pixel to world/TCP-relative 3D point on demand
+gripper:
+  tcp: gripper0_eef (pinch point); fixed top-down orientation, no wrist rotation
+  finger_closing_axis_world:
+  - 0
+  - 1
+  - 0
+  finger_separation_direction_world: +/- y
+  max_total_opening_m: 0.08
+  closed_total_opening_m: 0.0
+  note: move_ee translates TCP in world frame; gripper_opening_m is total gap (~0.08
+    open, ~0 closed); fingers span +/- opening/2 along y

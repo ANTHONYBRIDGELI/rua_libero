@@ -1,0 +1,3603 @@
+{
+ "libero_assets": {
+  "articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.mtl": {
+   "size": 455,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.mtl"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.obj": {
+   "size": 84367,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.obj"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.xml": {
+   "size": 1678,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base.xml"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base_col.obj": {
+   "size": 2867,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/basin_faucet_base_col.obj"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_base/visual/basin_faucet_base_vis.msh": {
+   "size": 108664,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_base/visual/basin_faucet_base_vis.msh"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.mtl": {
+   "size": 259,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.mtl"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.obj": {
+   "size": 34282,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.obj"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.xml": {
+   "size": 1468,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable.xml"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable_col.obj": {
+   "size": 1914,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/basin_faucet_movable_col.obj"
+  },
+  "articulated_objects/basin_faucet/basin_faucet_movable/visual/basin_faucet_movable_vis.msh": {
+   "size": 46672,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/basin_faucet_movable/visual/basin_faucet_movable_vis.msh"
+  },
+  "articulated_objects/basin_faucet/ceramic.png": {
+   "size": 1442030,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet/ceramic.png"
+  },
+  "articulated_objects/basin_faucet.xml": {
+   "size": 3442,
+   "src": "libero/libero/assets/articulated_objects/basin_faucet.xml"
+  },
+  "articulated_objects/faucet.xml": {
+   "size": 3128,
+   "src": "libero/libero/assets/articulated_objects/faucet.xml"
+  },
+  "articulated_objects/flat_stove/button_dark_texture.png": {
+   "size": 156406,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/button_dark_texture.png"
+  },
+  "articulated_objects/flat_stove/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/metal.png"
+  },
+  "articulated_objects/flat_stove/steel-scratched.png": {
+   "size": 391216,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/steel-scratched.png"
+  },
+  "articulated_objects/flat_stove/stove_burner/burnerplate.stl": {
+   "size": 35284,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_burner/burnerplate.stl"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/steel-scratched.png": {
+   "size": 391216,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/steel-scratched.png"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/stove_knob_base.mtl": {
+   "size": 251,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.mtl"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/stove_knob_base.obj": {
+   "size": 7395,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.obj"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/stove_knob_base.xml": {
+   "size": 4197,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base.xml"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/stove_knob_base_col.obj": {
+   "size": 13281,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/stove_knob_base_col.obj"
+  },
+  "articulated_objects/flat_stove/stove_knob_base/visual/stove_knob_base_vis.msh": {
+   "size": 13408,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_base/visual/stove_knob_base_vis.msh"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/button_dark_texture.png": {
+   "size": 156406,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/button_dark_texture.png"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/steel-scratched.png": {
+   "size": 391216,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/steel-scratched.png"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/stove_knob_button.mtl": {
+   "size": 257,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.mtl"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/stove_knob_button.obj": {
+   "size": 36265,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.obj"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/stove_knob_button.xml": {
+   "size": 5154,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button.xml"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/stove_knob_button_col.obj": {
+   "size": 17251,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/stove_knob_button_col.obj"
+  },
+  "articulated_objects/flat_stove/stove_knob_button/visual/stove_knob_button_vis.msh": {
+   "size": 34792,
+   "src": "libero/libero/assets/articulated_objects/flat_stove/stove_knob_button/visual/stove_knob_button_vis.msh"
+  },
+  "articulated_objects/flat_stove.xml": {
+   "size": 7180,
+   "src": "libero/libero/assets/articulated_objects/flat_stove.xml"
+  },
+  "articulated_objects/meshes/faucet/faucetbase.stl": {
+   "size": 28884,
+   "src": "libero/libero/assets/articulated_objects/meshes/faucet/faucetbase.stl"
+  },
+  "articulated_objects/meshes/faucet/faucethandle1.stl": {
+   "size": 6484,
+   "src": "libero/libero/assets/articulated_objects/meshes/faucet/faucethandle1.stl"
+  },
+  "articulated_objects/meshes/faucet/faucethead.stl": {
+   "size": 12884,
+   "src": "libero/libero/assets/articulated_objects/meshes/faucet/faucethead.stl"
+  },
+  "articulated_objects/meshes/microwave/micro.stl": {
+   "size": 14484,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/micro.stl"
+  },
+  "articulated_objects/meshes/microwave/microbutton.stl": {
+   "size": 5484,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microbutton.stl"
+  },
+  "articulated_objects/meshes/microwave/microdoor.stl": {
+   "size": 6484,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microdoor.stl"
+  },
+  "articulated_objects/meshes/microwave/microefeet.stl": {
+   "size": 7284,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microefeet.stl"
+  },
+  "articulated_objects/meshes/microwave/microfeet.stl": {
+   "size": 7284,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microfeet.stl"
+  },
+  "articulated_objects/meshes/microwave/microhandle.stl": {
+   "size": 8284,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microhandle.stl"
+  },
+  "articulated_objects/meshes/microwave/microwindow.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/meshes/microwave/microwindow.stl"
+  },
+  "articulated_objects/meshes/window/window_base.stl": {
+   "size": 2284,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/window_base.stl"
+  },
+  "articulated_objects/meshes/window/window_frame.stl": {
+   "size": 6484,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/window_frame.stl"
+  },
+  "articulated_objects/meshes/window/window_h_base.stl": {
+   "size": 2284,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/window_h_base.stl"
+  },
+  "articulated_objects/meshes/window/window_h_frame.stl": {
+   "size": 6484,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/window_h_frame.stl"
+  },
+  "articulated_objects/meshes/window/windowa_frame.stl": {
+   "size": 7684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowa_frame.stl"
+  },
+  "articulated_objects/meshes/window/windowa_glass.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowa_glass.stl"
+  },
+  "articulated_objects/meshes/window/windowa_h_frame.stl": {
+   "size": 7684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowa_h_frame.stl"
+  },
+  "articulated_objects/meshes/window/windowa_h_glass.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowa_h_glass.stl"
+  },
+  "articulated_objects/meshes/window/windowb_frame.stl": {
+   "size": 8284,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowb_frame.stl"
+  },
+  "articulated_objects/meshes/window/windowb_glass.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowb_glass.stl"
+  },
+  "articulated_objects/meshes/window/windowb_h_frame.stl": {
+   "size": 8284,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowb_h_frame.stl"
+  },
+  "articulated_objects/meshes/window/windowb_h_glass.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/meshes/window/windowb_h_glass.stl"
+  },
+  "articulated_objects/microwave/micro.stl": {
+   "size": 14484,
+   "src": "libero/libero/assets/articulated_objects/microwave/micro.stl"
+  },
+  "articulated_objects/microwave/microbutton.stl": {
+   "size": 5484,
+   "src": "libero/libero/assets/articulated_objects/microwave/microbutton.stl"
+  },
+  "articulated_objects/microwave/microdoor.stl": {
+   "size": 6484,
+   "src": "libero/libero/assets/articulated_objects/microwave/microdoor.stl"
+  },
+  "articulated_objects/microwave/microefeet.stl": {
+   "size": 7284,
+   "src": "libero/libero/assets/articulated_objects/microwave/microefeet.stl"
+  },
+  "articulated_objects/microwave/microfeet.stl": {
+   "size": 7284,
+   "src": "libero/libero/assets/articulated_objects/microwave/microfeet.stl"
+  },
+  "articulated_objects/microwave/microhandle.stl": {
+   "size": 8284,
+   "src": "libero/libero/assets/articulated_objects/microwave/microhandle.stl"
+  },
+  "articulated_objects/microwave/microwindow.stl": {
+   "size": 684,
+   "src": "libero/libero/assets/articulated_objects/microwave/microwindow.stl"
+  },
+  "articulated_objects/microwave.xml": {
+   "size": 4442,
+   "src": "libero/libero/assets/articulated_objects/microwave.xml"
+  },
+  "articulated_objects/short_cabinet/base/base.xml": {
+   "size": 2236,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/base.xml"
+  },
+  "articulated_objects/short_cabinet/base/base_col.obj": {
+   "size": 5648,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/base_col.obj"
+  },
+  "articulated_objects/short_cabinet/base/base_vis.mtl": {
+   "size": 231,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.mtl"
+  },
+  "articulated_objects/short_cabinet/base/base_vis.obj": {
+   "size": 8639,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.obj"
+  },
+  "articulated_objects/short_cabinet/base/base_vis.xml": {
+   "size": 2246,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/base_vis.xml"
+  },
+  "articulated_objects/short_cabinet/base/dark-wood.png": {
+   "size": 239227,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/dark-wood.png"
+  },
+  "articulated_objects/short_cabinet/base/visual/base_vis_vis.msh": {
+   "size": 10384,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/base/visual/base_vis_vis.msh"
+  },
+  "articulated_objects/short_cabinet/drawer_high/drawer_high.mtl": {
+   "size": 418,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.mtl"
+  },
+  "articulated_objects/short_cabinet/drawer_high/drawer_high.obj": {
+   "size": 95383,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_high/drawer_high.xml": {
+   "size": 3206,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high.xml"
+  },
+  "articulated_objects/short_cabinet/drawer_high/drawer_high_col.obj": {
+   "size": 9516,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/drawer_high_col.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_high/visual/drawer_high_vis.msh": {
+   "size": 155104,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_high/visual/drawer_high_vis.msh"
+  },
+  "articulated_objects/short_cabinet/drawer_low/drawer_low.mtl": {
+   "size": 417,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.mtl"
+  },
+  "articulated_objects/short_cabinet/drawer_low/drawer_low.obj": {
+   "size": 96112,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_low/drawer_low.xml": {
+   "size": 3208,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low.xml"
+  },
+  "articulated_objects/short_cabinet/drawer_low/drawer_low_col.obj": {
+   "size": 9593,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/drawer_low_col.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_low/visual/drawer_low_vis.msh": {
+   "size": 155104,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_low/visual/drawer_low_vis.msh"
+  },
+  "articulated_objects/short_cabinet/drawer_middle/drawer_middle.mtl": {
+   "size": 420,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.mtl"
+  },
+  "articulated_objects/short_cabinet/drawer_middle/drawer_middle.obj": {
+   "size": 95595,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_middle/drawer_middle.xml": {
+   "size": 3226,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle.xml"
+  },
+  "articulated_objects/short_cabinet/drawer_middle/drawer_middle_col.obj": {
+   "size": 9578,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/drawer_middle_col.obj"
+  },
+  "articulated_objects/short_cabinet/drawer_middle/visual/drawer_middle_vis.msh": {
+   "size": 155104,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet/drawer_middle/visual/drawer_middle_vis.msh"
+  },
+  "articulated_objects/short_cabinet.xml": {
+   "size": 11895,
+   "src": "libero/libero/assets/articulated_objects/short_cabinet.xml"
+  },
+  "articulated_objects/short_fridge/base/base.mtl": {
+   "size": 968,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/base.mtl"
+  },
+  "articulated_objects/short_fridge/base/base.obj": {
+   "size": 265129,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/base.obj"
+  },
+  "articulated_objects/short_fridge/base/base.xml": {
+   "size": 3628,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/base.xml"
+  },
+  "articulated_objects/short_fridge/base/base_col.obj": {
+   "size": 11530,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/base_col.obj"
+  },
+  "articulated_objects/short_fridge/base/visual/base_layers_vis.msh": {
+   "size": 13624,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/visual/base_layers_vis.msh"
+  },
+  "articulated_objects/short_fridge/base/visual/base_vis.msh": {
+   "size": 410848,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/base/visual/base_vis.msh"
+  },
+  "articulated_objects/short_fridge/door/door.mtl": {
+   "size": 606,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/door/door.mtl"
+  },
+  "articulated_objects/short_fridge/door/door.obj": {
+   "size": 7249,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/door/door.obj"
+  },
+  "articulated_objects/short_fridge/door/door.xml": {
+   "size": 2204,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/door/door.xml"
+  },
+  "articulated_objects/short_fridge/door/door_col.obj": {
+   "size": 5671,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/door/door_col.obj"
+  },
+  "articulated_objects/short_fridge/door/visual/door_vis.msh": {
+   "size": 14704,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/door/visual/door_vis.msh"
+  },
+  "articulated_objects/short_fridge/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/short_fridge/metal.png"
+  },
+  "articulated_objects/short_fridge.xml": {
+   "size": 6713,
+   "src": "libero/libero/assets/articulated_objects/short_fridge.xml"
+  },
+  "articulated_objects/slide_cabinet.xml": {
+   "size": 3738,
+   "src": "libero/libero/assets/articulated_objects/slide_cabinet.xml"
+  },
+  "articulated_objects/textures/metal1.png": {
+   "size": 289552,
+   "src": "libero/libero/assets/articulated_objects/textures/metal1.png"
+  },
+  "articulated_objects/textures/metal2.png": {
+   "size": 228486,
+   "src": "libero/libero/assets/articulated_objects/textures/metal2.png"
+  },
+  "articulated_objects/white_cabinet/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/metal.png"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_base/visual/white_cabinet_base_vis.msh": {
+   "size": 21400,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_base/visual/white_cabinet_base_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_bottom/visual/white_cabinet_bottom_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_bottom/visual/white_cabinet_bottom_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_bottom_handle/visual/white_cabinet_bottom_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_bottom_handle/visual/white_cabinet_bottom_handle_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_middle/visual/white_cabinet_middle_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_middle/visual/white_cabinet_middle_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_middle_handle/visual/white_cabinet_middle_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_middle_handle/visual/white_cabinet_middle_handle_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_top/visual/white_cabinet_top_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_top/visual/white_cabinet_top_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_cabinet_top_handle/visual/white_cabinet_top_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_cabinet_top_handle/visual/white_cabinet_top_handle_vis.msh"
+  },
+  "articulated_objects/white_cabinet/white_wood.png": {
+   "size": 2209978,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet/white_wood.png"
+  },
+  "articulated_objects/white_cabinet.xml": {
+   "size": 14365,
+   "src": "libero/libero/assets/articulated_objects/white_cabinet.xml"
+  },
+  "articulated_objects/window.xml": {
+   "size": 6773,
+   "src": "libero/libero/assets/articulated_objects/window.xml"
+  },
+  "articulated_objects/wooden_cabinet/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/metal.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh": {
+   "size": 21400,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.mtl": {
+   "size": 493,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.obj": {
+   "size": 14231,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.xml": {
+   "size": 3037,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base_col.obj": {
+   "size": 11202,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_base/wooden_cabinet_base_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/visual/wooden_cabinet_bottom_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/visual/wooden_cabinet_bottom_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.mtl": {
+   "size": 252,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.obj": {
+   "size": 5341,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.xml": {
+   "size": 2350,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom_col.obj": {
+   "size": 5609,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/visual/wooden_cabinet_bottom_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/visual/wooden_cabinet_bottom_handle_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.mtl": {
+   "size": 437,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.obj": {
+   "size": 22912,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml": {
+   "size": 1704,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle_col.obj": {
+   "size": 2820,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/visual/wooden_cabinet_middle_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/visual/wooden_cabinet_middle_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.mtl": {
+   "size": 252,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.obj": {
+   "size": 5332,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml": {
+   "size": 2350,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle_col.obj": {
+   "size": 5609,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/metal.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/visual/wooden_cabinet_middle_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/visual/wooden_cabinet_middle_handle_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.mtl": {
+   "size": 437,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.obj": {
+   "size": 22912,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml": {
+   "size": 1695,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle_col.obj": {
+   "size": 2820,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/dark_fine_wood.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/visual/wooden_cabinet_top_vis.msh": {
+   "size": 9088,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/visual/wooden_cabinet_top_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.mtl": {
+   "size": 253,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.obj": {
+   "size": 5342,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml": {
+   "size": 2326,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top_col.obj": {
+   "size": 5606,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top_col.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/metal.png"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/visual/wooden_cabinet_top_handle_vis.msh": {
+   "size": 40192,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/visual/wooden_cabinet_top_handle_vis.msh"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.mtl": {
+   "size": 434,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.mtl"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.obj": {
+   "size": 22909,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.obj"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml": {
+   "size": 1671,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml"
+  },
+  "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle_col.obj": {
+   "size": 2817,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle_col.obj"
+  },
+  "articulated_objects/wooden_cabinet.xml": {
+   "size": 14435,
+   "src": "libero/libero/assets/articulated_objects/wooden_cabinet.xml"
+  },
+  "scenes/black_book/black_book.mtl": {
+   "size": 657,
+   "src": "libero/libero/assets/scenes/black_book/black_book.mtl"
+  },
+  "scenes/black_book/black_book.obj": {
+   "size": 512689,
+   "src": "libero/libero/assets/scenes/black_book/black_book.obj"
+  },
+  "scenes/black_book/black_book.xml": {
+   "size": 1094,
+   "src": "libero/libero/assets/scenes/black_book/black_book.xml"
+  },
+  "scenes/black_book/black_book_texture.png": {
+   "size": 186624,
+   "src": "libero/libero/assets/scenes/black_book/black_book_texture.png"
+  },
+  "scenes/black_book/collision/black_book_ch.stl": {
+   "size": 3884,
+   "src": "libero/libero/assets/scenes/black_book/collision/black_book_ch.stl"
+  },
+  "scenes/black_book/visual/black_book_vis.msh": {
+   "size": 773296,
+   "src": "libero/libero/assets/scenes/black_book/visual/black_book_vis.msh"
+  },
+  "scenes/coffee_table_seats/FabricLeatherBuffaloRustic001_COL_VAR1_4K.png": {
+   "size": 12825082,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/FabricLeatherBuffaloRustic001_COL_VAR1_4K.png"
+  },
+  "scenes/coffee_table_seats/coffee_table_seats.mtl": {
+   "size": 293,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.mtl"
+  },
+  "scenes/coffee_table_seats/coffee_table_seats.obj": {
+   "size": 1633914,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.obj"
+  },
+  "scenes/coffee_table_seats/coffee_table_seats.xml": {
+   "size": 1205,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/coffee_table_seats.xml"
+  },
+  "scenes/coffee_table_seats/collision/coffee_table_seats_ch.stl": {
+   "size": 103284,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/collision/coffee_table_seats_ch.stl"
+  },
+  "scenes/coffee_table_seats/visual/coffee_table_seats_vis.msh": {
+   "size": 2073616,
+   "src": "libero/libero/assets/scenes/coffee_table_seats/visual/coffee_table_seats_vis.msh"
+  },
+  "scenes/desk/desk.mtl": {
+   "size": 657,
+   "src": "libero/libero/assets/scenes/desk/desk.mtl"
+  },
+  "scenes/desk/desk.obj": {
+   "size": 380512,
+   "src": "libero/libero/assets/scenes/desk/desk.obj"
+  },
+  "scenes/desk/desk.xml": {
+   "size": 2453,
+   "src": "libero/libero/assets/scenes/desk/desk.xml"
+  },
+  "scenes/desk/desk_col.obj": {
+   "size": 6524,
+   "src": "libero/libero/assets/scenes/desk/desk_col.obj"
+  },
+  "scenes/desk/desk_texture.png": {
+   "size": 489350,
+   "src": "libero/libero/assets/scenes/desk/desk_texture.png"
+  },
+  "scenes/desk/visual/desk_vis.msh": {
+   "size": 742624,
+   "src": "libero/libero/assets/scenes/desk/visual/desk_vis.msh"
+  },
+  "scenes/floor_lamp/collision/floor_lamp_ch.stl": {
+   "size": 149584,
+   "src": "libero/libero/assets/scenes/floor_lamp/collision/floor_lamp_ch.stl"
+  },
+  "scenes/floor_lamp/floor_lamp.mtl": {
+   "size": 2447,
+   "src": "libero/libero/assets/scenes/floor_lamp/floor_lamp.mtl"
+  },
+  "scenes/floor_lamp/floor_lamp.obj": {
+   "size": 5687626,
+   "src": "libero/libero/assets/scenes/floor_lamp/floor_lamp.obj"
+  },
+  "scenes/floor_lamp/floor_lamp.xml": {
+   "size": 1088,
+   "src": "libero/libero/assets/scenes/floor_lamp/floor_lamp.xml"
+  },
+  "scenes/floor_lamp/lamp_texture.png": {
+   "size": 24160,
+   "src": "libero/libero/assets/scenes/floor_lamp/lamp_texture.png"
+  },
+  "scenes/floor_lamp/visual/floor_lamp_vis.msh": {
+   "size": 7983160,
+   "src": "libero/libero/assets/scenes/floor_lamp/visual/floor_lamp_vis.msh"
+  },
+  "scenes/fridge/collision/fridge_ch.stl": {
+   "size": 43284,
+   "src": "libero/libero/assets/scenes/fridge/collision/fridge_ch.stl"
+  },
+  "scenes/fridge/fridge.mtl": {
+   "size": 265,
+   "src": "libero/libero/assets/scenes/fridge/fridge.mtl"
+  },
+  "scenes/fridge/fridge.obj": {
+   "size": 878298,
+   "src": "libero/libero/assets/scenes/fridge/fridge.obj"
+  },
+  "scenes/fridge/fridge.xml": {
+   "size": 1057,
+   "src": "libero/libero/assets/scenes/fridge/fridge.xml"
+  },
+  "scenes/fridge/kitchen_fridge_background.png": {
+   "size": 26145,
+   "src": "libero/libero/assets/scenes/fridge/kitchen_fridge_background.png"
+  },
+  "scenes/fridge/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/scenes/fridge/metal.png"
+  },
+  "scenes/fridge/steel-scratched.png": {
+   "size": 391216,
+   "src": "libero/libero/assets/scenes/fridge/steel-scratched.png"
+  },
+  "scenes/fridge/visual/fridge_vis.msh": {
+   "size": 1395808,
+   "src": "libero/libero/assets/scenes/fridge/visual/fridge_vis.msh"
+  },
+  "scenes/kitchen_background/collision/kitchen_background_ch.stl": {
+   "size": 5284,
+   "src": "libero/libero/assets/scenes/kitchen_background/collision/kitchen_background_ch.stl"
+  },
+  "scenes/kitchen_background/kitchen_background.mtl": {
+   "size": 2509,
+   "src": "libero/libero/assets/scenes/kitchen_background/kitchen_background.mtl"
+  },
+  "scenes/kitchen_background/kitchen_background.obj": {
+   "size": 4942104,
+   "src": "libero/libero/assets/scenes/kitchen_background/kitchen_background.obj"
+  },
+  "scenes/kitchen_background/kitchen_background.png": {
+   "size": 172490,
+   "src": "libero/libero/assets/scenes/kitchen_background/kitchen_background.png"
+  },
+  "scenes/kitchen_background/kitchen_background.xml": {
+   "size": 1194,
+   "src": "libero/libero/assets/scenes/kitchen_background/kitchen_background.xml"
+  },
+  "scenes/kitchen_background/visual/kitchen_background_vis.msh": {
+   "size": 7534528,
+   "src": "libero/libero/assets/scenes/kitchen_background/visual/kitchen_background_vis.msh"
+  },
+  "scenes/kitchen_background_hot_pot/collision/kitchen_background_hot_pot_ch.stl": {
+   "size": 52284,
+   "src": "libero/libero/assets/scenes/kitchen_background_hot_pot/collision/kitchen_background_hot_pot_ch.stl"
+  },
+  "scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.mtl": {
+   "size": 376,
+   "src": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.mtl"
+  },
+  "scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.obj": {
+   "size": 536306,
+   "src": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.obj"
+  },
+  "scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.xml": {
+   "size": 1278,
+   "src": "libero/libero/assets/scenes/kitchen_background_hot_pot/kitchen_background_hot_pot.xml"
+  },
+  "scenes/kitchen_background_hot_pot/visual/kitchen_background_hot_pot_vis.msh": {
+   "size": 845440,
+   "src": "libero/libero/assets/scenes/kitchen_background_hot_pot/visual/kitchen_background_hot_pot_vis.msh"
+  },
+  "scenes/kitchen_background_pot/collision/kitchen_background_pot_ch.stl": {
+   "size": 183784,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/collision/kitchen_background_pot_ch.stl"
+  },
+  "scenes/kitchen_background_pot/kitchen_background_pot.mtl": {
+   "size": 1197,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.mtl"
+  },
+  "scenes/kitchen_background_pot/kitchen_background_pot.obj": {
+   "size": 3828839,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.obj"
+  },
+  "scenes/kitchen_background_pot/kitchen_background_pot.png": {
+   "size": 19103,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.png"
+  },
+  "scenes/kitchen_background_pot/kitchen_background_pot.xml": {
+   "size": 1242,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/kitchen_background_pot.xml"
+  },
+  "scenes/kitchen_background_pot/visual/kitchen_background_pot_vis.msh": {
+   "size": 4344316,
+   "src": "libero/libero/assets/scenes/kitchen_background_pot/visual/kitchen_background_pot_vis.msh"
+  },
+  "scenes/kitchen_background_stove/collision/kitchen_background_stove_ch.stl": {
+   "size": 17584,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/collision/kitchen_background_stove_ch.stl"
+  },
+  "scenes/kitchen_background_stove/kitchen_background_stove.mtl": {
+   "size": 861,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.mtl"
+  },
+  "scenes/kitchen_background_stove/kitchen_background_stove.obj": {
+   "size": 5189498,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.obj"
+  },
+  "scenes/kitchen_background_stove/kitchen_background_stove.png": {
+   "size": 38611,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.png"
+  },
+  "scenes/kitchen_background_stove/kitchen_background_stove.xml": {
+   "size": 1260,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/kitchen_background_stove.xml"
+  },
+  "scenes/kitchen_background_stove/visual/kitchen_background_stove_vis.msh": {
+   "size": 6212608,
+   "src": "libero/libero/assets/scenes/kitchen_background_stove/visual/kitchen_background_stove_vis.msh"
+  },
+  "scenes/libero_coffee_table_base_style.xml": {
+   "size": 5888,
+   "src": "libero/libero/assets/scenes/libero_coffee_table_base_style.xml"
+  },
+  "scenes/libero_coffee_table_blue_style.xml": {
+   "size": 4855,
+   "src": "libero/libero/assets/scenes/libero_coffee_table_blue_style.xml"
+  },
+  "scenes/libero_coffee_table_warm_style.xml": {
+   "size": 5410,
+   "src": "libero/libero/assets/scenes/libero_coffee_table_warm_style.xml"
+  },
+  "scenes/libero_floor_base_style.xml": {
+   "size": 4216,
+   "src": "libero/libero/assets/scenes/libero_floor_base_style.xml"
+  },
+  "scenes/libero_floor_blue_style.xml": {
+   "size": 3890,
+   "src": "libero/libero/assets/scenes/libero_floor_blue_style.xml"
+  },
+  "scenes/libero_floor_coffee_style.xml": {
+   "size": 4122,
+   "src": "libero/libero/assets/scenes/libero_floor_coffee_style.xml"
+  },
+  "scenes/libero_floor_warm_style.xml": {
+   "size": 3910,
+   "src": "libero/libero/assets/scenes/libero_floor_warm_style.xml"
+  },
+  "scenes/libero_kitchen_tabletop_base_style.xml": {
+   "size": 7214,
+   "src": "libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml"
+  },
+  "scenes/libero_living_room_tabletop_base_style.xml": {
+   "size": 6745,
+   "src": "libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml"
+  },
+  "scenes/libero_study_base_style.xml": {
+   "size": 9420,
+   "src": "libero/libero/assets/scenes/libero_study_base_style.xml"
+  },
+  "scenes/libero_tabletop_base_style.xml": {
+   "size": 4857,
+   "src": "libero/libero/assets/scenes/libero_tabletop_base_style.xml"
+  },
+  "scenes/libero_tabletop_blue_style.xml": {
+   "size": 4924,
+   "src": "libero/libero/assets/scenes/libero_tabletop_blue_style.xml"
+  },
+  "scenes/libero_tabletop_warm_style.xml": {
+   "size": 4655,
+   "src": "libero/libero/assets/scenes/libero_tabletop_warm_style.xml"
+  },
+  "scenes/living_room/collision/living_room_ch.stl": {
+   "size": 29784,
+   "src": "libero/libero/assets/scenes/living_room/collision/living_room_ch.stl"
+  },
+  "scenes/living_room/living_room.mtl": {
+   "size": 1557,
+   "src": "libero/libero/assets/scenes/living_room/living_room.mtl"
+  },
+  "scenes/living_room/living_room.obj": {
+   "size": 4207621,
+   "src": "libero/libero/assets/scenes/living_room/living_room.obj"
+  },
+  "scenes/living_room/living_room.xml": {
+   "size": 1108,
+   "src": "libero/libero/assets/scenes/living_room/living_room.xml"
+  },
+  "scenes/living_room/living_room_wall_unit.png": {
+   "size": 65012,
+   "src": "libero/libero/assets/scenes/living_room/living_room_wall_unit.png"
+  },
+  "scenes/living_room/visual/living_room_vis.msh": {
+   "size": 6514576,
+   "src": "libero/libero/assets/scenes/living_room/visual/living_room_vis.msh"
+  },
+  "scenes/living_room_table/collision/living_room_table_ch.stl": {
+   "size": 232084,
+   "src": "libero/libero/assets/scenes/living_room_table/collision/living_room_table_ch.stl"
+  },
+  "scenes/living_room_table/living_room_table.mtl": {
+   "size": 312,
+   "src": "libero/libero/assets/scenes/living_room_table/living_room_table.mtl"
+  },
+  "scenes/living_room_table/living_room_table.obj": {
+   "size": 1079843,
+   "src": "libero/libero/assets/scenes/living_room_table/living_room_table.obj"
+  },
+  "scenes/living_room_table/living_room_table.xml": {
+   "size": 2331,
+   "src": "libero/libero/assets/scenes/living_room_table/living_room_table.xml"
+  },
+  "scenes/living_room_table/living_room_table_col.obj": {
+   "size": 5609,
+   "src": "libero/libero/assets/scenes/living_room_table/living_room_table_col.obj"
+  },
+  "scenes/living_room_table/living_room_table_texture.png": {
+   "size": 1331834,
+   "src": "libero/libero/assets/scenes/living_room_table/living_room_table_texture.png"
+  },
+  "scenes/living_room_table/visual/living_room_table_vis.msh": {
+   "size": 1699504,
+   "src": "libero/libero/assets/scenes/living_room_table/visual/living_room_table_vis.msh"
+  },
+  "scenes/office_book_shelf/ceramic.png": {
+   "size": 1442030,
+   "src": "libero/libero/assets/scenes/office_book_shelf/ceramic.png"
+  },
+  "scenes/office_book_shelf/collision/office_book_shelf_ch.stl": {
+   "size": 1084,
+   "src": "libero/libero/assets/scenes/office_book_shelf/collision/office_book_shelf_ch.stl"
+  },
+  "scenes/office_book_shelf/office_book_shelf.mtl": {
+   "size": 263,
+   "src": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.mtl"
+  },
+  "scenes/office_book_shelf/office_book_shelf.obj": {
+   "size": 20800,
+   "src": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.obj"
+  },
+  "scenes/office_book_shelf/office_book_shelf.xml": {
+   "size": 1160,
+   "src": "libero/libero/assets/scenes/office_book_shelf/office_book_shelf.xml"
+  },
+  "scenes/office_book_shelf/visual/office_book_shelf_vis.msh": {
+   "size": 45160,
+   "src": "libero/libero/assets/scenes/office_book_shelf/visual/office_book_shelf_vis.msh"
+  },
+  "scenes/plant/collision/plant_ch.stl": {
+   "size": 11584,
+   "src": "libero/libero/assets/scenes/plant/collision/plant_ch.stl"
+  },
+  "scenes/plant/plant.mtl": {
+   "size": 240,
+   "src": "libero/libero/assets/scenes/plant/plant.mtl"
+  },
+  "scenes/plant/plant.obj": {
+   "size": 574967,
+   "src": "libero/libero/assets/scenes/plant/plant.obj"
+  },
+  "scenes/plant/plant.xml": {
+   "size": 1034,
+   "src": "libero/libero/assets/scenes/plant/plant.xml"
+  },
+  "scenes/plant/plant_texture.png": {
+   "size": 1583401,
+   "src": "libero/libero/assets/scenes/plant/plant_texture.png"
+  },
+  "scenes/plant/visual/plant_vis.msh": {
+   "size": 732472,
+   "src": "libero/libero/assets/scenes/plant/visual/plant_vis.msh"
+  },
+  "scenes/short_coffee_table/Marble062_COL_4K.png": {
+   "size": 9625750,
+   "src": "libero/libero/assets/scenes/short_coffee_table/Marble062_COL_4K.png"
+  },
+  "scenes/short_coffee_table/collision/short_coffee_table_ch.stl": {
+   "size": 15084,
+   "src": "libero/libero/assets/scenes/short_coffee_table/collision/short_coffee_table_ch.stl"
+  },
+  "scenes/short_coffee_table/short_coffee_table.mtl": {
+   "size": 285,
+   "src": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.mtl"
+  },
+  "scenes/short_coffee_table/short_coffee_table.obj": {
+   "size": 58190,
+   "src": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.obj"
+  },
+  "scenes/short_coffee_table/short_coffee_table.xml": {
+   "size": 1180,
+   "src": "libero/libero/assets/scenes/short_coffee_table/short_coffee_table.xml"
+  },
+  "scenes/short_coffee_table/visual/short_coffee_table_vis.msh": {
+   "size": 73888,
+   "src": "libero/libero/assets/scenes/short_coffee_table/visual/short_coffee_table_vis.msh"
+  },
+  "scenes/study_background/collision/study_background_ch.stl": {
+   "size": 5584,
+   "src": "libero/libero/assets/scenes/study_background/collision/study_background_ch.stl"
+  },
+  "scenes/study_background/study_background.mtl": {
+   "size": 242,
+   "src": "libero/libero/assets/scenes/study_background/study_background.mtl"
+  },
+  "scenes/study_background/study_background.obj": {
+   "size": 602332,
+   "src": "libero/libero/assets/scenes/study_background/study_background.obj"
+  },
+  "scenes/study_background/study_background.png": {
+   "size": 1184577,
+   "src": "libero/libero/assets/scenes/study_background/study_background.png"
+  },
+  "scenes/study_background/study_background.xml": {
+   "size": 1158,
+   "src": "libero/libero/assets/scenes/study_background/study_background.xml"
+  },
+  "scenes/study_background/visual/study_background_vis.msh": {
+   "size": 777616,
+   "src": "libero/libero/assets/scenes/study_background/visual/study_background_vis.msh"
+  },
+  "scenes/study_wall_painting/collision/study_wall_painting_ch.stl": {
+   "size": 1984,
+   "src": "libero/libero/assets/scenes/study_wall_painting/collision/study_wall_painting_ch.stl"
+  },
+  "scenes/study_wall_painting/study_wall_painting.mtl": {
+   "size": 272,
+   "src": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.mtl"
+  },
+  "scenes/study_wall_painting/study_wall_painting.obj": {
+   "size": 47958,
+   "src": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.obj"
+  },
+  "scenes/study_wall_painting/study_wall_painting.png": {
+   "size": 432815,
+   "src": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.png"
+  },
+  "scenes/study_wall_painting/study_wall_painting.xml": {
+   "size": 1194,
+   "src": "libero/libero/assets/scenes/study_wall_painting/study_wall_painting.xml"
+  },
+  "scenes/study_wall_painting/visual/study_wall_painting_vis.msh": {
+   "size": 98080,
+   "src": "libero/libero/assets/scenes/study_wall_painting/visual/study_wall_painting_vis.msh"
+  },
+  "scenes/wall_decoration/visual/wall_decoration_vis.msh": {
+   "size": 1312,
+   "src": "libero/libero/assets/scenes/wall_decoration/visual/wall_decoration_vis.msh"
+  },
+  "scenes/wall_decoration/wall_decoration.mtl": {
+   "size": 254,
+   "src": "libero/libero/assets/scenes/wall_decoration/wall_decoration.mtl"
+  },
+  "scenes/wall_decoration/wall_decoration.obj": {
+   "size": 1117,
+   "src": "libero/libero/assets/scenes/wall_decoration/wall_decoration.obj"
+  },
+  "scenes/wall_decoration/wall_decoration_texture.jpg": {
+   "size": 1924813,
+   "src": "libero/libero/assets/scenes/wall_decoration/wall_decoration_texture.jpg"
+  },
+  "scenes/wall_decoration/wall_decoration_texture.png": {
+   "size": 4492846,
+   "src": "libero/libero/assets/scenes/wall_decoration/wall_decoration_texture.png"
+  },
+  "serving_region.xml": {
+   "size": 616,
+   "src": "libero/libero/assets/serving_region.xml"
+  },
+  "stable_hope_objects/alphabet_soup/alphabet_soup.xml": {
+   "size": 5812,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup.xml"
+  },
+  "stable_hope_objects/alphabet_soup/alphabet_soup_col.obj": {
+   "size": 20622,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup_col.obj"
+  },
+  "stable_hope_objects/alphabet_soup/texture_map.png": {
+   "size": 1138366,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/texture_map.png"
+  },
+  "stable_hope_objects/alphabet_soup/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/textured.mtl"
+  },
+  "stable_hope_objects/alphabet_soup/textured.obj": {
+   "size": 2360661,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/textured.obj"
+  },
+  "stable_hope_objects/alphabet_soup/visual/textured_vis.msh": {
+   "size": 1496788,
+   "src": "libero/libero/assets/stable_hope_objects/alphabet_soup/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/bbq_sauce/bbq_sauce.mtl": {
+   "size": 259,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.mtl"
+  },
+  "stable_hope_objects/bbq_sauce/bbq_sauce.obj": {
+   "size": 1750112,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.obj"
+  },
+  "stable_hope_objects/bbq_sauce/bbq_sauce.xml": {
+   "size": 1680,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.xml"
+  },
+  "stable_hope_objects/bbq_sauce/hope_bbq_coll.obj": {
+   "size": 9280,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/hope_bbq_coll.obj"
+  },
+  "stable_hope_objects/bbq_sauce/texture_map.png": {
+   "size": 2089204,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/texture_map.png"
+  },
+  "stable_hope_objects/bbq_sauce/visual/bbq_sauce_vis.msh": {
+   "size": 1737736,
+   "src": "libero/libero/assets/stable_hope_objects/bbq_sauce/visual/bbq_sauce_vis.msh"
+  },
+  "stable_hope_objects/butter/butter.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/butter/butter.mtl"
+  },
+  "stable_hope_objects/butter/butter.obj": {
+   "size": 2446598,
+   "src": "libero/libero/assets/stable_hope_objects/butter/butter.obj"
+  },
+  "stable_hope_objects/butter/butter.xml": {
+   "size": 1053,
+   "src": "libero/libero/assets/stable_hope_objects/butter/butter.xml"
+  },
+  "stable_hope_objects/butter/hope_butter_coll.obj": {
+   "size": 956,
+   "src": "libero/libero/assets/stable_hope_objects/butter/hope_butter_coll.obj"
+  },
+  "stable_hope_objects/butter/texture_map.png": {
+   "size": 3158511,
+   "src": "libero/libero/assets/stable_hope_objects/butter/texture_map.png"
+  },
+  "stable_hope_objects/butter/visual/butter_vis.msh": {
+   "size": 1554676,
+   "src": "libero/libero/assets/stable_hope_objects/butter/visual/butter_vis.msh"
+  },
+  "stable_hope_objects/chocolate_pudding/chocolate_pudding.xml": {
+   "size": 1065,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/chocolate_pudding.xml"
+  },
+  "stable_hope_objects/chocolate_pudding/chocolate_pudding_col.obj": {
+   "size": 984,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/chocolate_pudding_col.obj"
+  },
+  "stable_hope_objects/chocolate_pudding/texture_map.png": {
+   "size": 3334239,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/texture_map.png"
+  },
+  "stable_hope_objects/chocolate_pudding/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/textured.mtl"
+  },
+  "stable_hope_objects/chocolate_pudding/textured.obj": {
+   "size": 3069329,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/textured.obj"
+  },
+  "stable_hope_objects/chocolate_pudding/visual/textured_vis.msh": {
+   "size": 1949848,
+   "src": "libero/libero/assets/stable_hope_objects/chocolate_pudding/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/cookies/cookies.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/cookies/cookies.mtl"
+  },
+  "stable_hope_objects/cookies/cookies.xml": {
+   "size": 1063,
+   "src": "libero/libero/assets/stable_hope_objects/cookies/cookies.xml"
+  },
+  "stable_hope_objects/cookies/texture_map.png": {
+   "size": 3248302,
+   "src": "libero/libero/assets/stable_hope_objects/cookies/texture_map.png"
+  },
+  "stable_hope_objects/cookies/visual/cookies_vis.msh": {
+   "size": 1928248,
+   "src": "libero/libero/assets/stable_hope_objects/cookies/visual/cookies_vis.msh"
+  },
+  "stable_hope_objects/cream_cheese/cream_cheese.mtl": {
+   "size": 259,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.mtl"
+  },
+  "stable_hope_objects/cream_cheese/cream_cheese.obj": {
+   "size": 1593380,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.obj"
+  },
+  "stable_hope_objects/cream_cheese/cream_cheese.xml": {
+   "size": 1550,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/cream_cheese.xml"
+  },
+  "stable_hope_objects/cream_cheese/hope_cream_cheese_coll.obj": {
+   "size": 962,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/hope_cream_cheese_coll.obj"
+  },
+  "stable_hope_objects/cream_cheese/texture_map.png": {
+   "size": 3071899,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/texture_map.png"
+  },
+  "stable_hope_objects/cream_cheese/visual/cream_cheese_vis.msh": {
+   "size": 1753612,
+   "src": "libero/libero/assets/stable_hope_objects/cream_cheese/visual/cream_cheese_vis.msh"
+  },
+  "stable_hope_objects/ketchup/ketchup.xml": {
+   "size": 3656,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/ketchup.xml"
+  },
+  "stable_hope_objects/ketchup/ketchup_col.obj": {
+   "size": 11493,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/ketchup_col.obj"
+  },
+  "stable_hope_objects/ketchup/texture_map.png": {
+   "size": 1898296,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/texture_map.png"
+  },
+  "stable_hope_objects/ketchup/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/textured.mtl"
+  },
+  "stable_hope_objects/ketchup/textured.obj": {
+   "size": 2628402,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/textured.obj"
+  },
+  "stable_hope_objects/ketchup/visual/textured_vis.msh": {
+   "size": 1677796,
+   "src": "libero/libero/assets/stable_hope_objects/ketchup/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese.xml": {
+   "size": 1070,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese.xml"
+  },
+  "stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese_col.obj": {
+   "size": 991,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese_col.obj"
+  },
+  "stable_hope_objects/macaroni_and_cheese/texture_map.png": {
+   "size": 3069741,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/texture_map.png"
+  },
+  "stable_hope_objects/macaroni_and_cheese/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/textured.mtl"
+  },
+  "stable_hope_objects/macaroni_and_cheese/textured.obj": {
+   "size": 3433961,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/textured.obj"
+  },
+  "stable_hope_objects/macaroni_and_cheese/visual/textured_vis.msh": {
+   "size": 2179240,
+   "src": "libero/libero/assets/stable_hope_objects/macaroni_and_cheese/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/milk/collision/textured_ch.stl": {
+   "size": 64684,
+   "src": "libero/libero/assets/stable_hope_objects/milk/collision/textured_ch.stl"
+  },
+  "stable_hope_objects/milk/milk.xml": {
+   "size": 1778,
+   "src": "libero/libero/assets/stable_hope_objects/milk/milk.xml"
+  },
+  "stable_hope_objects/milk/milk_col.obj": {
+   "size": 3791,
+   "src": "libero/libero/assets/stable_hope_objects/milk/milk_col.obj"
+  },
+  "stable_hope_objects/milk/texture_map.png": {
+   "size": 3384036,
+   "src": "libero/libero/assets/stable_hope_objects/milk/texture_map.png"
+  },
+  "stable_hope_objects/milk/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/milk/textured.mtl"
+  },
+  "stable_hope_objects/milk/textured.obj": {
+   "size": 2485070,
+   "src": "libero/libero/assets/stable_hope_objects/milk/textured.obj"
+  },
+  "stable_hope_objects/milk/visual/textured_vis.msh": {
+   "size": 1578328,
+   "src": "libero/libero/assets/stable_hope_objects/milk/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/new_salad_dressing/new_salad_dressing.xml": {
+   "size": 4441,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/new_salad_dressing.xml"
+  },
+  "stable_hope_objects/new_salad_dressing/salad_dressing_col.obj": {
+   "size": 14516,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/salad_dressing_col.obj"
+  },
+  "stable_hope_objects/new_salad_dressing/texture_map.png": {
+   "size": 2721594,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/texture_map.png"
+  },
+  "stable_hope_objects/new_salad_dressing/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/textured.mtl"
+  },
+  "stable_hope_objects/new_salad_dressing/textured.obj": {
+   "size": 3329104,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/textured.obj"
+  },
+  "stable_hope_objects/new_salad_dressing/visual/textured_vis.msh": {
+   "size": 2117896,
+   "src": "libero/libero/assets/stable_hope_objects/new_salad_dressing/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/orange_juice/collision/textured_ch.stl": {
+   "size": 64684,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/collision/textured_ch.stl"
+  },
+  "stable_hope_objects/orange_juice/orange_juice.xml": {
+   "size": 1786,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/orange_juice.xml"
+  },
+  "stable_hope_objects/orange_juice/orange_juice_col.obj": {
+   "size": 3801,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/orange_juice_col.obj"
+  },
+  "stable_hope_objects/orange_juice/texture_map.png": {
+   "size": 3637784,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/texture_map.png"
+  },
+  "stable_hope_objects/orange_juice/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/textured.mtl"
+  },
+  "stable_hope_objects/orange_juice/textured.obj": {
+   "size": 3398580,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/textured.obj"
+  },
+  "stable_hope_objects/orange_juice/visual/textured_vis.msh": {
+   "size": 2152672,
+   "src": "libero/libero/assets/stable_hope_objects/orange_juice/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/popcorn/popcorn.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.mtl"
+  },
+  "stable_hope_objects/popcorn/popcorn.obj": {
+   "size": 3055007,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.obj"
+  },
+  "stable_hope_objects/popcorn/popcorn.xml": {
+   "size": 1077,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/popcorn.xml"
+  },
+  "stable_hope_objects/popcorn/popcorn_coll.obj": {
+   "size": 965,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/popcorn_coll.obj"
+  },
+  "stable_hope_objects/popcorn/texture_map.png": {
+   "size": 3231298,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/texture_map.png"
+  },
+  "stable_hope_objects/popcorn/visual/popcorn_vis.msh": {
+   "size": 1942072,
+   "src": "libero/libero/assets/stable_hope_objects/popcorn/visual/popcorn_vis.msh"
+  },
+  "stable_hope_objects/salad_dressing/salad_dressing.xml": {
+   "size": 4379,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/salad_dressing.xml"
+  },
+  "stable_hope_objects/salad_dressing/salad_dressing_col.obj": {
+   "size": 14516,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/salad_dressing_col.obj"
+  },
+  "stable_hope_objects/salad_dressing/texture_map.png": {
+   "size": 2721594,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/texture_map.png"
+  },
+  "stable_hope_objects/salad_dressing/textured.mtl": {
+   "size": 48,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/textured.mtl"
+  },
+  "stable_hope_objects/salad_dressing/textured.obj": {
+   "size": 3329104,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/textured.obj"
+  },
+  "stable_hope_objects/salad_dressing/visual/textured_vis.msh": {
+   "size": 2117896,
+   "src": "libero/libero/assets/stable_hope_objects/salad_dressing/visual/textured_vis.msh"
+  },
+  "stable_hope_objects/tomato_sauce/texture_map.png": {
+   "size": 2451651,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/texture_map.png"
+  },
+  "stable_hope_objects/tomato_sauce/textured.mtl": {
+   "size": 50,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/textured.mtl"
+  },
+  "stable_hope_objects/tomato_sauce/textured.obj": {
+   "size": 4935386,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/textured.obj"
+  },
+  "stable_hope_objects/tomato_sauce/tomato_sauce.xml": {
+   "size": 6520,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce.xml"
+  },
+  "stable_hope_objects/tomato_sauce/tomato_sauce_col.obj": {
+   "size": 23679,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce_col.obj"
+  },
+  "stable_hope_objects/tomato_sauce/visual/textured_vis.msh": {
+   "size": 3087520,
+   "src": "libero/libero/assets/stable_hope_objects/tomato_sauce/visual/textured_vis.msh"
+  },
+  "stable_scanned_objects/akita_black_bowl/akita_black_bowl.mtl": {
+   "size": 244,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.mtl"
+  },
+  "stable_scanned_objects/akita_black_bowl/akita_black_bowl.obj": {
+   "size": 4232879,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.obj"
+  },
+  "stable_scanned_objects/akita_black_bowl/akita_black_bowl.xml": {
+   "size": 10343,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl.xml"
+  },
+  "stable_scanned_objects/akita_black_bowl/akita_black_bowl_col.obj": {
+   "size": 40089,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/akita_black_bowl_col.obj"
+  },
+  "stable_scanned_objects/akita_black_bowl/texture.png": {
+   "size": 12751242,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/texture.png"
+  },
+  "stable_scanned_objects/akita_black_bowl/visual/akita_black_bowl_vis.msh": {
+   "size": 4592392,
+   "src": "libero/libero/assets/stable_scanned_objects/akita_black_bowl/visual/akita_black_bowl_vis.msh"
+  },
+  "stable_scanned_objects/basin_faucet_base/basin_faucet_base.mtl": {
+   "size": 455,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.mtl"
+  },
+  "stable_scanned_objects/basin_faucet_base/basin_faucet_base.obj": {
+   "size": 84367,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.obj"
+  },
+  "stable_scanned_objects/basin_faucet_base/basin_faucet_base.xml": {
+   "size": 1678,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base.xml"
+  },
+  "stable_scanned_objects/basin_faucet_base/basin_faucet_base_col.obj": {
+   "size": 2867,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/basin_faucet_base_col.obj"
+  },
+  "stable_scanned_objects/basin_faucet_base/visual/basin_faucet_base_vis.msh": {
+   "size": 108664,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_base/visual/basin_faucet_base_vis.msh"
+  },
+  "stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.mtl": {
+   "size": 259,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.mtl"
+  },
+  "stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.obj": {
+   "size": 34282,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.obj"
+  },
+  "stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.xml": {
+   "size": 1468,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable.xml"
+  },
+  "stable_scanned_objects/basin_faucet_movable/basin_faucet_movable_col.obj": {
+   "size": 1914,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/basin_faucet_movable_col.obj"
+  },
+  "stable_scanned_objects/basin_faucet_movable/visual/basin_faucet_movable_vis.msh": {
+   "size": 46672,
+   "src": "libero/libero/assets/stable_scanned_objects/basin_faucet_movable/visual/basin_faucet_movable_vis.msh"
+  },
+  "stable_scanned_objects/basket/basket.mtl": {
+   "size": 235,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/basket.mtl"
+  },
+  "stable_scanned_objects/basket/basket.obj": {
+   "size": 7049522,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/basket.obj"
+  },
+  "stable_scanned_objects/basket/basket.xml": {
+   "size": 2167,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/basket.xml"
+  },
+  "stable_scanned_objects/basket/basket_col.obj": {
+   "size": 4642,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/basket_col.obj"
+  },
+  "stable_scanned_objects/basket/texture.png": {
+   "size": 11112400,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/texture.png"
+  },
+  "stable_scanned_objects/basket/visual/basket_vis.msh": {
+   "size": 7170136,
+   "src": "libero/libero/assets/stable_scanned_objects/basket/visual/basket_vis.msh"
+  },
+  "stable_scanned_objects/bowl.zip": {
+   "size": 4614115,
+   "src": "libero/libero/assets/stable_scanned_objects/bowl.zip"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.mtl": {
+   "size": 266,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.mtl"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.obj": {
+   "size": 918767,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.obj"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml": {
+   "size": 6791,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan_col.obj": {
+   "size": 24673,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan_col.obj"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/texture.png": {
+   "size": 752681,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/texture.png"
+  },
+  "stable_scanned_objects/chefmate_8_frypan/visual/chefmate_8_frypan_vis.msh": {
+   "size": 1006576,
+   "src": "libero/libero/assets/stable_scanned_objects/chefmate_8_frypan/visual/chefmate_8_frypan_vis.msh"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.mtl": {
+   "size": 279,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.mtl"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.obj": {
+   "size": 1602426,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.obj"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml": {
+   "size": 6886,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin_col.obj": {
+   "size": 24771,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin_col.obj"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/texture.png": {
+   "size": 311263,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/texture.png"
+  },
+  "stable_scanned_objects/glazed_rim_porcelain_ramekin/visual/glazed_rim_porcelain_ramekin_vis.msh": {
+   "size": 1757608,
+   "src": "libero/libero/assets/stable_scanned_objects/glazed_rim_porcelain_ramekin/visual/glazed_rim_porcelain_ramekin_vis.msh"
+  },
+  "stable_scanned_objects/plate/model.mtl": {
+   "size": 410,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/model.mtl"
+  },
+  "stable_scanned_objects/plate/model.obj": {
+   "size": 297757,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/model.obj"
+  },
+  "stable_scanned_objects/plate/plate.xml": {
+   "size": 3158,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/plate.xml"
+  },
+  "stable_scanned_objects/plate/plate_col.obj": {
+   "size": 9608,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/plate_col.obj"
+  },
+  "stable_scanned_objects/plate/texture.png": {
+   "size": 8660937,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/texture.png"
+  },
+  "stable_scanned_objects/plate/visual/model_vis.msh": {
+   "size": 374128,
+   "src": "libero/libero/assets/stable_scanned_objects/plate/visual/model_vis.msh"
+  },
+  "stable_scanned_objects/red_bowl/ceramic_bowl_col.obj": {
+   "size": 36010,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/ceramic_bowl_col.obj"
+  },
+  "stable_scanned_objects/red_bowl/model.mtl": {
+   "size": 410,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/model.mtl"
+  },
+  "stable_scanned_objects/red_bowl/model.obj": {
+   "size": 1224919,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/model.obj"
+  },
+  "stable_scanned_objects/red_bowl/red_bowl.xml": {
+   "size": 9294,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/red_bowl.xml"
+  },
+  "stable_scanned_objects/red_bowl/texture.png": {
+   "size": 7982813,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/texture.png"
+  },
+  "stable_scanned_objects/red_bowl/visual/model_vis.msh": {
+   "size": 1515256,
+   "src": "libero/libero/assets/stable_scanned_objects/red_bowl/visual/model_vis.msh"
+  },
+  "stable_scanned_objects/simple_rack/simple_rack.mtl": {
+   "size": 137,
+   "src": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.mtl"
+  },
+  "stable_scanned_objects/simple_rack/simple_rack.obj": {
+   "size": 111916,
+   "src": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.obj"
+  },
+  "stable_scanned_objects/simple_rack/simple_rack.xml": {
+   "size": 4287,
+   "src": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack.xml"
+  },
+  "stable_scanned_objects/simple_rack/simple_rack_col.obj": {
+   "size": 14472,
+   "src": "libero/libero/assets/stable_scanned_objects/simple_rack/simple_rack_col.obj"
+  },
+  "stable_scanned_objects/simple_rack/visual/simple_rack_vis.msh": {
+   "size": 188800,
+   "src": "libero/libero/assets/stable_scanned_objects/simple_rack/visual/simple_rack_vis.msh"
+  },
+  "stable_scanned_objects/white_bowl/ceramic_bowl_col.obj": {
+   "size": 36010,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/ceramic_bowl_col.obj"
+  },
+  "stable_scanned_objects/white_bowl/model.mtl": {
+   "size": 410,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/model.mtl"
+  },
+  "stable_scanned_objects/white_bowl/model.obj": {
+   "size": 1224919,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/model.obj"
+  },
+  "stable_scanned_objects/white_bowl/texture.png": {
+   "size": 7982813,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/texture.png"
+  },
+  "stable_scanned_objects/white_bowl/visual/model_vis.msh": {
+   "size": 1515256,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/visual/model_vis.msh"
+  },
+  "stable_scanned_objects/white_bowl/white_bowl.xml": {
+   "size": 9307,
+   "src": "libero/libero/assets/stable_scanned_objects/white_bowl/white_bowl.xml"
+  },
+  "textures/brown_ceramic_tile.png": {
+   "size": 1192761,
+   "src": "libero/libero/assets/textures/brown_ceramic_tile.png"
+  },
+  "textures/canvas_sky_blue.png": {
+   "size": 1748434,
+   "src": "libero/libero/assets/textures/canvas_sky_blue.png"
+  },
+  "textures/capriccio_sky.png": {
+   "size": 939041,
+   "src": "libero/libero/assets/textures/capriccio_sky.png"
+  },
+  "textures/ceramic.png": {
+   "size": 1442030,
+   "src": "libero/libero/assets/textures/ceramic.png"
+  },
+  "textures/cream-plaster.png": {
+   "size": 696397,
+   "src": "libero/libero/assets/textures/cream-plaster.png"
+  },
+  "textures/dapper_gray_floor.png": {
+   "size": 176753,
+   "src": "libero/libero/assets/textures/dapper_gray_floor.png"
+  },
+  "textures/dark_blue_wall.png": {
+   "size": 1216412,
+   "src": "libero/libero/assets/textures/dark_blue_wall.png"
+  },
+  "textures/dark_floor_texture.png": {
+   "size": 432717,
+   "src": "libero/libero/assets/textures/dark_floor_texture.png"
+  },
+  "textures/dark_gray_plaster.png": {
+   "size": 172397,
+   "src": "libero/libero/assets/textures/dark_gray_plaster.png"
+  },
+  "textures/dark_green_plaster_wall.png": {
+   "size": 6873572,
+   "src": "libero/libero/assets/textures/dark_green_plaster_wall.png"
+  },
+  "textures/gray_ceramic_tile.png": {
+   "size": 435890,
+   "src": "libero/libero/assets/textures/gray_ceramic_tile.png"
+  },
+  "textures/gray_floor.png": {
+   "size": 1289546,
+   "src": "libero/libero/assets/textures/gray_floor.png"
+  },
+  "textures/gray_plaster.png": {
+   "size": 700270,
+   "src": "libero/libero/assets/textures/gray_plaster.png"
+  },
+  "textures/gray_wall.png": {
+   "size": 7088154,
+   "src": "libero/libero/assets/textures/gray_wall.png"
+  },
+  "textures/grigia_caldera_porcelain_floor.png": {
+   "size": 87431,
+   "src": "libero/libero/assets/textures/grigia_caldera_porcelain_floor.png"
+  },
+  "textures/kona_gotham.png": {
+   "size": 17680,
+   "src": "libero/libero/assets/textures/kona_gotham.png"
+  },
+  "textures/light-gray-floor-tile.png": {
+   "size": 73373,
+   "src": "libero/libero/assets/textures/light-gray-floor-tile.png"
+  },
+  "textures/light-gray-plaster.png": {
+   "size": 516639,
+   "src": "libero/libero/assets/textures/light-gray-plaster.png"
+  },
+  "textures/light_blue_wall.png": {
+   "size": 180284,
+   "src": "libero/libero/assets/textures/light_blue_wall.png"
+  },
+  "textures/light_floor.png": {
+   "size": 868219,
+   "src": "libero/libero/assets/textures/light_floor.png"
+  },
+  "textures/light_gray_plaster.png": {
+   "size": 1309377,
+   "src": "libero/libero/assets/textures/light_gray_plaster.png"
+  },
+  "textures/light_grey_plaster.png": {
+   "size": 392158,
+   "src": "libero/libero/assets/textures/light_grey_plaster.png"
+  },
+  "textures/marble_floor.png": {
+   "size": 158880,
+   "src": "libero/libero/assets/textures/marble_floor.png"
+  },
+  "textures/martin_novak_wood_table.png": {
+   "size": 940180,
+   "src": "libero/libero/assets/textures/martin_novak_wood_table.png"
+  },
+  "textures/meeka-beige-plaster.png": {
+   "size": 657870,
+   "src": "libero/libero/assets/textures/meeka-beige-plaster.png"
+  },
+  "textures/new_light_gray_plaster.png": {
+   "size": 1457824,
+   "src": "libero/libero/assets/textures/new_light_gray_plaster.png"
+  },
+  "textures/rustic_floor.png": {
+   "size": 350989,
+   "src": "libero/libero/assets/textures/rustic_floor.png"
+  },
+  "textures/seamless_wood_planks_floor.png": {
+   "size": 3174441,
+   "src": "libero/libero/assets/textures/seamless_wood_planks_floor.png"
+  },
+  "textures/smooth_light_gray_plaster.png": {
+   "size": 516639,
+   "src": "libero/libero/assets/textures/smooth_light_gray_plaster.png"
+  },
+  "textures/stucco_wall.png": {
+   "size": 282099,
+   "src": "libero/libero/assets/textures/stucco_wall.png"
+  },
+  "textures/table_light_wood.png": {
+   "size": 202250,
+   "src": "libero/libero/assets/textures/table_light_wood.png"
+  },
+  "textures/tile_grigia_caldera_porcelain_floor.png": {
+   "size": 73373,
+   "src": "libero/libero/assets/textures/tile_grigia_caldera_porcelain_floor.png"
+  },
+  "textures/white_marble_floor.png": {
+   "size": 652993,
+   "src": "libero/libero/assets/textures/white_marble_floor.png"
+  },
+  "textures/white_wall.png": {
+   "size": 15793,
+   "src": "libero/libero/assets/textures/white_wall.png"
+  },
+  "textures/yellow_linen_wall_texture.png": {
+   "size": 607573,
+   "src": "libero/libero/assets/textures/yellow_linen_wall_texture.png"
+  },
+  "turbosquid_objects/black_book/black_book.mtl": {
+   "size": 657,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/black_book.mtl"
+  },
+  "turbosquid_objects/black_book/black_book.obj": {
+   "size": 512689,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/black_book.obj"
+  },
+  "turbosquid_objects/black_book/black_book.xml": {
+   "size": 1086,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/black_book.xml"
+  },
+  "turbosquid_objects/black_book/black_book_col.obj": {
+   "size": 933,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/black_book_col.obj"
+  },
+  "turbosquid_objects/black_book/black_book_texture.png": {
+   "size": 186624,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/black_book_texture.png"
+  },
+  "turbosquid_objects/black_book/visual/black_book_vis.msh": {
+   "size": 773296,
+   "src": "libero/libero/assets/turbosquid_objects/black_book/visual/black_book_vis.msh"
+  },
+  "turbosquid_objects/bowl_drainer/bowl_drainer.mtl": {
+   "size": 240,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.mtl"
+  },
+  "turbosquid_objects/bowl_drainer/bowl_drainer.obj": {
+   "size": 1103826,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.obj"
+  },
+  "turbosquid_objects/bowl_drainer/bowl_drainer.xml": {
+   "size": 2844,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer.xml"
+  },
+  "turbosquid_objects/bowl_drainer/bowl_drainer_col.obj": {
+   "size": 5689,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/bowl_drainer_col.obj"
+  },
+  "turbosquid_objects/bowl_drainer/ceramic.png": {
+   "size": 1442030,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/ceramic.png"
+  },
+  "turbosquid_objects/bowl_drainer/visual/bowl_drainer_vis.msh": {
+   "size": 1597984,
+   "src": "libero/libero/assets/turbosquid_objects/bowl_drainer/visual/bowl_drainer_vis.msh"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy.mtl": {
+   "size": 245,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.mtl"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy.obj": {
+   "size": 2413068,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.obj"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy.xml": {
+   "size": 5572,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy.xml"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy_col.obj": {
+   "size": 16196,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_col.obj"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy_site.obj": {
+   "size": 3797,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_site.obj"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy_site.xml": {
+   "size": 1415,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_site.xml"
+  },
+  "turbosquid_objects/desk_caddy/desk_caddy_texture.png": {
+   "size": 11230178,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/desk_caddy_texture.png"
+  },
+  "turbosquid_objects/desk_caddy/visual/desk_caddy_vis.msh": {
+   "size": 2696776,
+   "src": "libero/libero/assets/turbosquid_objects/desk_caddy/visual/desk_caddy_vis.msh"
+  },
+  "turbosquid_objects/dining_set_group/dining_set_group.xml": {
+   "size": 2706,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_group.xml"
+  },
+  "turbosquid_objects/dining_set_group/dining_set_utensils.mtl": {
+   "size": 256,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_utensils.mtl"
+  },
+  "turbosquid_objects/dining_set_group/dining_set_utensils.obj": {
+   "size": 160007,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/dining_set_utensils.obj"
+  },
+  "turbosquid_objects/dining_set_group/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/metal.png"
+  },
+  "turbosquid_objects/dining_set_group/visual/dining_set_utensils_vis.msh": {
+   "size": 262240,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/visual/dining_set_utensils_vis.msh"
+  },
+  "turbosquid_objects/dining_set_group/white_linen_texture.png": {
+   "size": 465048,
+   "src": "libero/libero/assets/turbosquid_objects/dining_set_group/white_linen_texture.png"
+  },
+  "turbosquid_objects/moka_pot/metal_diff.png": {
+   "size": 1036822,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/metal_diff.png"
+  },
+  "turbosquid_objects/moka_pot/moka_pot.xml": {
+   "size": 4917,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot.xml"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_body.mtl": {
+   "size": 244,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_body.mtl"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_body.obj": {
+   "size": 109476,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_body.obj"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_col.obj": {
+   "size": 14278,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_col.obj"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_handle.mtl": {
+   "size": 248,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.mtl"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_handle.obj": {
+   "size": 49121,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.obj"
+  },
+  "turbosquid_objects/moka_pot/moka_pot_handle.xml": {
+   "size": 4430,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/moka_pot_handle.xml"
+  },
+  "turbosquid_objects/moka_pot/rubber_black.png": {
+   "size": 492169,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/rubber_black.png"
+  },
+  "turbosquid_objects/moka_pot/visual/moka_pot_body_vis.msh": {
+   "size": 155212,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/visual/moka_pot_body_vis.msh"
+  },
+  "turbosquid_objects/moka_pot/visual/moka_pot_handle_vis.msh": {
+   "size": 81772,
+   "src": "libero/libero/assets/turbosquid_objects/moka_pot/visual/moka_pot_handle_vis.msh"
+  },
+  "turbosquid_objects/porcelain_mug/porcelain_mug.mtl": {
+   "size": 251,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.mtl"
+  },
+  "turbosquid_objects/porcelain_mug/porcelain_mug.obj": {
+   "size": 1558046,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.obj"
+  },
+  "turbosquid_objects/porcelain_mug/porcelain_mug.xml": {
+   "size": 6073,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug.xml"
+  },
+  "turbosquid_objects/porcelain_mug/porcelain_mug_col.obj": {
+   "size": 21253,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug_col.obj"
+  },
+  "turbosquid_objects/porcelain_mug/porcelain_mug_texture.png": {
+   "size": 7293802,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/porcelain_mug_texture.png"
+  },
+  "turbosquid_objects/porcelain_mug/visual/porcelain_mug_vis.msh": {
+   "size": 1797568,
+   "src": "libero/libero/assets/turbosquid_objects/porcelain_mug/visual/porcelain_mug_vis.msh"
+  },
+  "turbosquid_objects/red_coffee_mug/red_coffee_mug.mtl": {
+   "size": 253,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.mtl"
+  },
+  "turbosquid_objects/red_coffee_mug/red_coffee_mug.obj": {
+   "size": 1035116,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.obj"
+  },
+  "turbosquid_objects/red_coffee_mug/red_coffee_mug.xml": {
+   "size": 3485,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml"
+  },
+  "turbosquid_objects/red_coffee_mug/red_coffee_mug_col.obj": {
+   "size": 10365,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug_col.obj"
+  },
+  "turbosquid_objects/red_coffee_mug/red_coffee_mug_texture.png": {
+   "size": 9780486,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/red_coffee_mug_texture.png"
+  },
+  "turbosquid_objects/red_coffee_mug/visual/red_coffee_mug_vis.msh": {
+   "size": 1212208,
+   "src": "libero/libero/assets/turbosquid_objects/red_coffee_mug/visual/red_coffee_mug_vis.msh"
+  },
+  "turbosquid_objects/white_storage_box/ceramic.png": {
+   "size": 1442030,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/ceramic.png"
+  },
+  "turbosquid_objects/white_storage_box/visual/white_storage_box_vis.msh": {
+   "size": 48400,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/visual/white_storage_box_vis.msh"
+  },
+  "turbosquid_objects/white_storage_box/white_storage_box.mtl": {
+   "size": 244,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.mtl"
+  },
+  "turbosquid_objects/white_storage_box/white_storage_box.obj": {
+   "size": 30847,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.obj"
+  },
+  "turbosquid_objects/white_storage_box/white_storage_box.xml": {
+   "size": 2491,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box.xml"
+  },
+  "turbosquid_objects/white_storage_box/white_storage_box_col.obj": {
+   "size": 3745,
+   "src": "libero/libero/assets/turbosquid_objects/white_storage_box/white_storage_box_col.obj"
+  },
+  "turbosquid_objects/white_yellow_mug/visual/white_yellow_mug_vis.msh": {
+   "size": 913048,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/visual/white_yellow_mug_vis.msh"
+  },
+  "turbosquid_objects/white_yellow_mug/white_yellow_mug.mtl": {
+   "size": 257,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.mtl"
+  },
+  "turbosquid_objects/white_yellow_mug/white_yellow_mug.obj": {
+   "size": 774409,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.obj"
+  },
+  "turbosquid_objects/white_yellow_mug/white_yellow_mug.xml": {
+   "size": 10121,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml"
+  },
+  "turbosquid_objects/white_yellow_mug/white_yellow_mug_col.obj": {
+   "size": 38330,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug_col.obj"
+  },
+  "turbosquid_objects/white_yellow_mug/white_yellow_mug_texture.png": {
+   "size": 8119611,
+   "src": "libero/libero/assets/turbosquid_objects/white_yellow_mug/white_yellow_mug_texture.png"
+  },
+  "turbosquid_objects/wine_bottle/Cork_Texture_by_faycop.jpg": {
+   "size": 277008,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/Cork_Texture_by_faycop.jpg"
+  },
+  "turbosquid_objects/wine_bottle/cork_texture.png": {
+   "size": 1322298,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/cork_texture.png"
+  },
+  "turbosquid_objects/wine_bottle/label_wine.png": {
+   "size": 158360,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/label_wine.png"
+  },
+  "turbosquid_objects/wine_bottle/visual/wine_bottle_red_cork_vis.msh": {
+   "size": 96352,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_cork_vis.msh"
+  },
+  "turbosquid_objects/wine_bottle/visual/wine_bottle_red_logo_vis.msh": {
+   "size": 3472,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_logo_vis.msh"
+  },
+  "turbosquid_objects/wine_bottle/visual/wine_bottle_red_main_vis.msh": {
+   "size": 487096,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/visual/wine_bottle_red_main_vis.msh"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle.xml": {
+   "size": 6827,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle.xml"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_cork.mtl": {
+   "size": 263,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_cork.mtl"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_cork.obj": {
+   "size": 59786,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_cork.obj"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_logo.mtl": {
+   "size": 251,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_logo.mtl"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_logo.obj": {
+   "size": 2768,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_logo.obj"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_main.mtl": {
+   "size": 606,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.mtl"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_main.obj": {
+   "size": 304055,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.obj"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_main.xml": {
+   "size": 5875,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main.xml"
+  },
+  "turbosquid_objects/wine_bottle/wine_bottle_red_main_col.obj": {
+   "size": 20286,
+   "src": "libero/libero/assets/turbosquid_objects/wine_bottle/wine_bottle_red_main_col.obj"
+  },
+  "turbosquid_objects/wine_rack/light-wood.png": {
+   "size": 801173,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/light-wood.png"
+  },
+  "turbosquid_objects/wine_rack/light_yellow_metal.png": {
+   "size": 1729294,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/light_yellow_metal.png"
+  },
+  "turbosquid_objects/wine_rack/mahogany.png": {
+   "size": 66375,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/mahogany.png"
+  },
+  "turbosquid_objects/wine_rack/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/metal.png"
+  },
+  "turbosquid_objects/wine_rack/visual/wine_rack_planes_vis.msh": {
+   "size": 65140,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_planes_vis.msh"
+  },
+  "turbosquid_objects/wine_rack/visual/wine_rack_stand_vis.msh": {
+   "size": 41488,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_stand_vis.msh"
+  },
+  "turbosquid_objects/wine_rack/visual/wine_rack_stoppers_vis.msh": {
+   "size": 20752,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/visual/wine_rack_stoppers_vis.msh"
+  },
+  "turbosquid_objects/wine_rack/wine_rack.xml": {
+   "size": 4121,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack.xml"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_planes.mtl": {
+   "size": 321,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.mtl"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_planes.obj": {
+   "size": 45151,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.obj"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_planes.xml": {
+   "size": 1372,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes.xml"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_planes_col.obj": {
+   "size": 1900,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_planes_col.obj"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stand.mtl": {
+   "size": 343,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.mtl"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stand.obj": {
+   "size": 28554,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.obj"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stand.xml": {
+   "size": 2071,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand.xml"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stand_col.obj": {
+   "size": 4719,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stand_col.obj"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stoppers.mtl": {
+   "size": 1714,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.mtl"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stoppers.obj": {
+   "size": 17925,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.obj"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stoppers.xml": {
+   "size": 1388,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers.xml"
+  },
+  "turbosquid_objects/wine_rack/wine_rack_stoppers_col.obj": {
+   "size": 1918,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack/wine_rack_stoppers_col.obj"
+  },
+  "turbosquid_objects/wine_rack_stand/metal.png": {
+   "size": 196878,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/metal.png"
+  },
+  "turbosquid_objects/wine_rack_stand/visual/wine_rack_stand_vis.msh": {
+   "size": 41488,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/visual/wine_rack_stand_vis.msh"
+  },
+  "turbosquid_objects/wine_rack_stand/wine_rack_stand.mtl": {
+   "size": 242,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.mtl"
+  },
+  "turbosquid_objects/wine_rack_stand/wine_rack_stand.obj": {
+   "size": 28554,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.obj"
+  },
+  "turbosquid_objects/wine_rack_stand/wine_rack_stand.xml": {
+   "size": 2067,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand.xml"
+  },
+  "turbosquid_objects/wine_rack_stand/wine_rack_stand_col.obj": {
+   "size": 4723,
+   "src": "libero/libero/assets/turbosquid_objects/wine_rack_stand/wine_rack_stand_col.obj"
+  },
+  "turbosquid_objects/wooden_cabinet_base/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/dark_fine_wood.png"
+  },
+  "turbosquid_objects/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh": {
+   "size": 21400,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/visual/wooden_cabinet_base_vis.msh"
+  },
+  "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.mtl": {
+   "size": 441,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.mtl"
+  },
+  "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.obj": {
+   "size": 14212,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.obj"
+  },
+  "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml": {
+   "size": 3038,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml"
+  },
+  "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base_col.obj": {
+   "size": 11328,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base_col.obj"
+  },
+  "turbosquid_objects/wooden_shelf/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/dark_fine_wood.png"
+  },
+  "turbosquid_objects/wooden_shelf/visual/wooden_shelf_vis.msh": {
+   "size": 21400,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/visual/wooden_shelf_vis.msh"
+  },
+  "turbosquid_objects/wooden_shelf/wooden_shelf.mtl": {
+   "size": 486,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.mtl"
+  },
+  "turbosquid_objects/wooden_shelf/wooden_shelf.obj": {
+   "size": 14229,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.obj"
+  },
+  "turbosquid_objects/wooden_shelf/wooden_shelf.xml": {
+   "size": 3658,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf.xml"
+  },
+  "turbosquid_objects/wooden_shelf/wooden_shelf_col.obj": {
+   "size": 11321,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_shelf/wooden_shelf_col.obj"
+  },
+  "turbosquid_objects/wooden_tray/crate_mat_BaseColor.png": {
+   "size": 4988248,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/crate_mat_BaseColor.png"
+  },
+  "turbosquid_objects/wooden_tray/visual/wooden_tray_vis.msh": {
+   "size": 19456,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/visual/wooden_tray_vis.msh"
+  },
+  "turbosquid_objects/wooden_tray/wooden_tray.mtl": {
+   "size": 307,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.mtl"
+  },
+  "turbosquid_objects/wooden_tray/wooden_tray.obj": {
+   "size": 13536,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.obj"
+  },
+  "turbosquid_objects/wooden_tray/wooden_tray.xml": {
+   "size": 4573,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray.xml"
+  },
+  "turbosquid_objects/wooden_tray/wooden_tray_col.obj": {
+   "size": 14261,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_tray/wooden_tray_col.obj"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/dark_fine_wood.png": {
+   "size": 42358,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/dark_fine_wood.png"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/visual/wooden_two_layer_shelf_vis.msh": {
+   "size": 11896,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/visual/wooden_two_layer_shelf_vis.msh"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.mtl": {
+   "size": 439,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.mtl"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.obj": {
+   "size": 8385,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.obj"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml": {
+   "size": 2825,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_col.obj": {
+   "size": 8243,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_col.obj"
+  },
+  "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_site.obj": {
+   "size": 2833,
+   "src": "libero/libero/assets/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf_site.obj"
+  },
+  "turbosquid_objects/yellow_book/visual/yellow_book_vis.msh": {
+   "size": 773296,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/visual/yellow_book_vis.msh"
+  },
+  "turbosquid_objects/yellow_book/yellow_book.mtl": {
+   "size": 631,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.mtl"
+  },
+  "turbosquid_objects/yellow_book/yellow_book.obj": {
+   "size": 511301,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.obj"
+  },
+  "turbosquid_objects/yellow_book/yellow_book.png": {
+   "size": 14194,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.png"
+  },
+  "turbosquid_objects/yellow_book/yellow_book.xml": {
+   "size": 1085,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book.xml"
+  },
+  "turbosquid_objects/yellow_book/yellow_book_col.obj": {
+   "size": 934,
+   "src": "libero/libero/assets/turbosquid_objects/yellow_book/yellow_book_col.obj"
+  },
+  "wall.xml": {
+   "size": 755,
+   "src": "libero/libero/assets/wall.xml"
+  },
+  "wall_frames.stl": {
+   "size": 20084,
+   "src": "libero/libero/assets/wall_frames.stl"
+  }
+ },
+ "libero_bddl": {
+  "libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl": {
+   "size": 1485,
+   "src": "libero/libero/bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl"
+  },
+  "libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it.bddl": {
+   "size": 2233,
+   "src": "libero/libero/bddl_files/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it.bddl"
+  },
+  "libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl": {
+   "size": 1836,
+   "src": "libero/libero/bddl_files/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl"
+  },
+  "libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl": {
+   "size": 1551,
+   "src": "libero/libero/bddl_files/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl"
+  },
+  "libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl": {
+   "size": 2295,
+   "src": "libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl"
+  },
+  "libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl": {
+   "size": 3284,
+   "src": "libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl"
+  },
+  "libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl": {
+   "size": 3267,
+   "src": "libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl"
+  },
+  "libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl": {
+   "size": 2241,
+   "src": "libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl"
+  },
+  "libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl": {
+   "size": 2458,
+   "src": "libero/libero/bddl_files/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl"
+  },
+  "libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl": {
+   "size": 2055,
+   "src": "libero/libero/bddl_files/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl"
+  },
+  "libero_10/tasks_info.txt": {
+   "size": 1131,
+   "src": "libero/libero/bddl_files/libero_10/tasks_info.txt"
+  },
+  "libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2417,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it.bddl": {
+   "size": 2526,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet_and_put_the_black_bowl_on_top_of_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2472,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it.bddl": {
+   "size": 2509,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_put_the_butter_at_the_back_in_the_top_drawer_of_the_cabinet_and_close_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it.bddl": {
+   "size": 2510,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_put_the_butter_at_the_front_in_the_top_drawer_of_the_cabinet_and_close_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE10_put_the_chocolate_pudding_in_the_top_drawer_of_the_cabinet_and_close_it.bddl": {
+   "size": 2530,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE10_put_the_chocolate_pudding_in_the_top_drawer_of_the_cabinet_and_close_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet.bddl": {
+   "size": 1629,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE1_open_the_bottom_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 1623,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet_and_put_the_bowl_in_it.bddl": {
+   "size": 1721,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE1_open_the_top_drawer_of_the_cabinet_and_put_the_bowl_in_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_the_plate.bddl": {
+   "size": 1631,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 1667,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE1_put_the_black_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2382,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_open_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_back_on_the_plate.bddl": {
+   "size": 2402,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_back_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_front_on_the_plate.bddl": {
+   "size": 2403,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_put_the_black_bowl_at_the_front_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate.bddl": {
+   "size": 2404,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 2433,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_put_the_middle_black_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle.bddl": {
+   "size": 2446,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle.bddl"
+  },
+  "libero_90/KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl.bddl": {
+   "size": 2446,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE2_stack_the_middle_black_bowl_on_the_back_black_bowl.bddl"
+  },
+  "libero_90/KITCHEN_SCENE3_put_the_frying_pan_on_the_stove.bddl": {
+   "size": 1468,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE3_put_the_frying_pan_on_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove.bddl": {
+   "size": 1448,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE3_put_the_moka_pot_on_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE3_turn_on_the_stove.bddl": {
+   "size": 1402,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE3_turn_on_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_frying_pan_on_it.bddl": {
+   "size": 1505,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_frying_pan_on_it.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet.bddl": {
+   "size": 2127,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet_and_open_the_top_drawer.bddl": {
+   "size": 2185,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_close_the_bottom_drawer_of_the_cabinet_and_open_the_top_drawer.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet.bddl": {
+   "size": 2182,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_black_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 2163,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_put_the_black_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet.bddl": {
+   "size": 2173,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack.bddl": {
+   "size": 2143,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE4_put_the_wine_bottle_on_the_wine_rack.bddl"
+  },
+  "libero_90/KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2011,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE5_close_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2066,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_the_plate.bddl": {
+   "size": 2019,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 2053,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE5_put_the_black_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE5_put_the_ketchup_in_the_top_drawer_of_the_cabinet.bddl": {
+   "size": 2045,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE5_put_the_ketchup_in_the_top_drawer_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE6_close_the_microwave.bddl": {
+   "size": 1723,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE6_close_the_microwave.bddl"
+  },
+  "libero_90/KITCHEN_SCENE6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug.bddl": {
+   "size": 1834,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug.bddl"
+  },
+  "libero_90/KITCHEN_SCENE7_open_the_microwave.bddl": {
+   "size": 1408,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE7_open_the_microwave.bddl"
+  },
+  "libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate.bddl": {
+   "size": 1441,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE7_put_the_white_bowl_on_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE7_put_the_white_bowl_to_the_right_of_the_plate.bddl": {
+   "size": 1479,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE7_put_the_white_bowl_to_the_right_of_the_plate.bddl"
+  },
+  "libero_90/KITCHEN_SCENE8_put_the_right_moka_pot_on_the_stove.bddl": {
+   "size": 1499,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE8_put_the_right_moka_pot_on_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE8_turn_off_the_stove.bddl": {
+   "size": 1427,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE8_turn_off_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_the_cabinet_shelf.bddl": {
+   "size": 2118,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_the_cabinet_shelf.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_top_of_the_cabinet.bddl": {
+   "size": 2117,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_put_the_frying_pan_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf.bddl": {
+   "size": 2124,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_put_the_frying_pan_under_the_cabinet_shelf.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_put_the_white_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 2103,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_put_the_white_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_turn_on_the_stove.bddl": {
+   "size": 2021,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_turn_on_the_stove.bddl"
+  },
+  "libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it.bddl": {
+   "size": 2124,
+   "src": "libero/libero/bddl_files/libero_90/KITCHEN_SCENE9_turn_on_the_stove_and_put_the_frying_pan_on_it.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket.bddl": {
+   "size": 2217,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket.bddl": {
+   "size": 2218,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_ketchup_and_put_it_in_the_basket.bddl": {
+   "size": 2199,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE1_pick_up_the_ketchup_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket.bddl": {
+   "size": 2214,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_alphabet_soup_and_put_it_in_the_basket.bddl": {
+   "size": 3210,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE2_pick_up_the_alphabet_soup_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_butter_and_put_it_in_the_basket.bddl": {
+   "size": 3189,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE2_pick_up_the_butter_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket.bddl": {
+   "size": 3183,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE2_pick_up_the_milk_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket.bddl": {
+   "size": 3207,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE2_pick_up_the_orange_juice_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE2_pick_up_the_tomato_sauce_and_put_it_in_the_basket.bddl": {
+   "size": 3207,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE2_pick_up_the_tomato_sauce_and_put_it_in_the_basket.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_alphabet_soup_and_put_it_in_the_tray.bddl": {
+   "size": 2569,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE3_pick_up_the_alphabet_soup_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_butter_and_put_it_in_the_tray.bddl": {
+   "size": 2548,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE3_pick_up_the_butter_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_cream_cheese_and_put_it_in_the_tray.bddl": {
+   "size": 2566,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE3_pick_up_the_cream_cheese_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_ketchup_and_put_it_in_the_tray.bddl": {
+   "size": 2551,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE3_pick_up_the_ketchup_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE3_pick_up_the_tomato_sauce_and_put_it_in_the_tray.bddl": {
+   "size": 2566,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE3_pick_up_the_tomato_sauce_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_black_bowl_on_the_left_and_put_it_in_the_tray.bddl": {
+   "size": 2363,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_pick_up_the_black_bowl_on_the_left_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_chocolate_pudding_and_put_it_in_the_tray.bddl": {
+   "size": 2360,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_pick_up_the_chocolate_pudding_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray.bddl": {
+   "size": 2359,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_pick_up_the_salad_dressing_and_put_it_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray.bddl": {
+   "size": 2436,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_stack_the_left_bowl_on_the_right_bowl_and_place_them_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE4_stack_the_right_bowl_on_the_left_bowl_and_place_them_in_the_tray.bddl": {
+   "size": 2436,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE4_stack_the_right_bowl_on_the_left_bowl_and_place_them_in_the_tray.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_left_plate.bddl": {
+   "size": 2122,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_left_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_right_plate.bddl": {
+   "size": 2123,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE5_put_the_red_mug_on_the_right_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate.bddl": {
+   "size": 2122,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate.bddl": {
+   "size": 2140,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE5_put_the_yellow_and_white_mug_on_the_right_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate.bddl": {
+   "size": 2372,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_left_of_the_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl": {
+   "size": 2374,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE6_put_the_chocolate_pudding_to_the_right_of_the_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_red_mug_on_the_plate.bddl": {
+   "size": 2316,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE6_put_the_red_mug_on_the_plate.bddl"
+  },
+  "libero_90/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate.bddl": {
+   "size": 2316,
+   "src": "libero/libero/bddl_files/libero_90/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate.bddl"
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl": {
+   "size": 2057,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl": {
+   "size": 2055,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl": {
+   "size": 2057,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy.bddl": {
+   "size": 2075,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl": {
+   "size": 1757,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl": {
+   "size": 1759,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl": {
+   "size": 1757,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl": {
+   "size": 1759,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE2_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl": {
+   "size": 2896,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_front_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl": {
+   "size": 2894,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl": {
+   "size": 2896,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_book_and_place_it_in_the_right_compartment_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy.bddl": {
+   "size": 2909,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy.bddl": {
+   "size": 2909,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy.bddl"
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_in_the_middle_and_place_it_on_the_cabinet_shelf.bddl": {
+   "size": 2028,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE4_pick_up_the_book_in_the_middle_and_place_it_on_the_cabinet_shelf.bddl"
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_left_and_place_it_on_top_of_the_shelf.bddl": {
+   "size": 2025,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE4_pick_up_the_book_on_the_left_and_place_it_on_top_of_the_shelf.bddl"
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_on_the_cabinet_shelf.bddl": {
+   "size": 2029,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_on_the_cabinet_shelf.bddl"
+  },
+  "libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf.bddl": {
+   "size": 2035,
+   "src": "libero/libero/bddl_files/libero_90/STUDY_SCENE4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf.bddl"
+  },
+  "libero_90/tasks_info.txt": {
+   "size": 8799,
+   "src": "libero/libero/bddl_files/libero_90/tasks_info.txt"
+  },
+  "libero_goal/open_the_middle_drawer_of_the_cabinet.bddl": {
+   "size": 2943,
+   "src": "libero/libero/bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl"
+  },
+  "libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl": {
+   "size": 2998,
+   "src": "libero/libero/bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl"
+  },
+  "libero_goal/push_the_plate_to_the_front_of_the_stove.bddl": {
+   "size": 2964,
+   "src": "libero/libero/bddl_files/libero_goal/push_the_plate_to_the_front_of_the_stove.bddl"
+  },
+  "libero_goal/put_the_bowl_on_the_plate.bddl": {
+   "size": 2927,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_bowl_on_the_plate.bddl"
+  },
+  "libero_goal/put_the_bowl_on_the_stove.bddl": {
+   "size": 2961,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl"
+  },
+  "libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl": {
+   "size": 2975,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_bowl_on_top_of_the_cabinet.bddl"
+  },
+  "libero_goal/put_the_cream_cheese_in_the_bowl.bddl": {
+   "size": 2948,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_cream_cheese_in_the_bowl.bddl"
+  },
+  "libero_goal/put_the_wine_bottle_on_the_rack.bddl": {
+   "size": 2953,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_wine_bottle_on_the_rack.bddl"
+  },
+  "libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl": {
+   "size": 2972,
+   "src": "libero/libero/bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl"
+  },
+  "libero_goal/tasks_info.txt": {
+   "size": 685,
+   "src": "libero/libero/bddl_files/libero_goal/tasks_info.txt"
+  },
+  "libero_goal/turn_on_the_stove.bddl": {
+   "size": 2891,
+   "src": "libero/libero/bddl_files/libero_goal/turn_on_the_stove.bddl"
+  },
+  "libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl": {
+   "size": 2123,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl": {
+   "size": 2144,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl": {
+   "size": 2108,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_butter_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl": {
+   "size": 2168,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": {
+   "size": 2114,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl": {
+   "size": 2099,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_ketchup_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl": {
+   "size": 2102,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl": {
+   "size": 2132,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl": {
+   "size": 2129,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl": {
+   "size": 2117,
+   "src": "libero/libero/bddl_files/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket.bddl"
+  },
+  "libero_object/tasks_info.txt": {
+   "size": 876,
+   "src": "libero/libero/bddl_files/libero_object/tasks_info.txt"
+  },
+  "libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl": {
+   "size": 3035,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl": {
+   "size": 3001,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl": {
+   "size": 3059,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl": {
+   "size": 3006,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl": {
+   "size": 3011,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl": {
+   "size": 3011,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl": {
+   "size": 2982,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl": {
+   "size": 2983,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl": {
+   "size": 2991,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl": {
+   "size": 3000,
+   "src": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate.bddl"
+  },
+  "libero_spatial/tasks_info.txt": {
+   "size": 1091,
+   "src": "libero/libero/bddl_files/libero_spatial/tasks_info.txt"
+  }
+ },
+ "libero_source_assets": {
+  "gripper/panda_gripper/finger.stl": {
+   "size": 1684,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/finger.stl"
+  },
+  "gripper/panda_gripper/finger_longer.stl": {
+   "size": 2884,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/finger_longer.stl"
+  },
+  "gripper/panda_gripper/finger_vis.dae": {
+   "size": 51239,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/finger_vis.dae"
+  },
+  "gripper/panda_gripper/finger_vis.mtl": {
+   "size": 432,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/finger_vis.mtl"
+  },
+  "gripper/panda_gripper/finger_vis.obj": {
+   "size": 65235,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/finger_vis.obj"
+  },
+  "gripper/panda_gripper/finger_vis.stl": {
+   "size": 31284,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/finger_vis.stl"
+  },
+  "gripper/panda_gripper/hand.stl": {
+   "size": 10084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/hand.stl"
+  },
+  "gripper/panda_gripper/hand_vis.dae": {
+   "size": 549239,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/hand_vis.dae"
+  },
+  "gripper/panda_gripper/hand_vis.mtl": {
+   "size": 1038,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/hand_vis.mtl"
+  },
+  "gripper/panda_gripper/hand_vis.obj": {
+   "size": 737011,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/hand_vis.obj"
+  },
+  "gripper/panda_gripper/hand_vis.stl": {
+   "size": 353984,
+   "repo_path": "robosuite/models/assets/grippers/meshes/panda_gripper/hand_vis.stl"
+  },
+  "panda/meshes/finger.stl": {
+   "size": 1684,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/finger.stl"
+  },
+  "panda/meshes/hand.stl": {
+   "size": 10084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/hand.stl"
+  },
+  "panda/meshes/link0.stl": {
+   "size": 10084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link0.stl"
+  },
+  "panda/meshes/link1.stl": {
+   "size": 625884,
+   "repo_path": "robosuite/models/assets/robots/panda/meshes/link1.stl"
+  },
+  "panda/meshes/link2.stl": {
+   "size": 15084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link2.stl"
+  },
+  "panda/meshes/link3.stl": {
+   "size": 15084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link3.stl"
+  },
+  "panda/meshes/link4.stl": {
+   "size": 15084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link4.stl"
+  },
+  "panda/meshes/link5.stl": {
+   "size": 15084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link5.stl"
+  },
+  "panda/meshes/link6.stl": {
+   "size": 10084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link6.stl"
+  },
+  "panda/meshes/link7.stl": {
+   "size": 10084,
+   "repo_path": "robosuite/models/assets/bullet_data/panda_description/meshes/collision/link7.stl"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_0.obj": {
+   "size": 358725,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_0.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_1.obj": {
+   "size": 122052,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_1.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_10.obj": {
+   "size": 407944,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_10.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_11.obj": {
+   "size": 24799,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_11.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_2.obj": {
+   "size": 731627,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_2.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_3.obj": {
+   "size": 58037,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_3.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_4.obj": {
+   "size": 256094,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_4.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_5.obj": {
+   "size": 21416,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_5.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_6.obj": {
+   "size": 4495,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_6.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_7.obj": {
+   "size": 34000,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_7.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_8.obj": {
+   "size": 3621712,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_8.obj"
+  },
+  "panda/obj_meshes/link0_vis/link0_vis_9.obj": {
+   "size": 125294,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link0_vis/link0_vis_9.obj"
+  },
+  "panda/obj_meshes/link1_vis/link1_vis.obj": {
+   "size": 3676668,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link1_vis/link1_vis.obj"
+  },
+  "panda/obj_meshes/link2_vis/link2_vis.obj": {
+   "size": 3713545,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link2_vis/link2_vis.obj"
+  },
+  "panda/obj_meshes/link3_vis/link3_vis_0.obj": {
+   "size": 3499294,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link3_vis/link3_vis_0.obj"
+  },
+  "panda/obj_meshes/link3_vis/link3_vis_1.obj": {
+   "size": 81340,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link3_vis/link3_vis_1.obj"
+  },
+  "panda/obj_meshes/link3_vis/link3_vis_2.obj": {
+   "size": 98021,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link3_vis/link3_vis_2.obj"
+  },
+  "panda/obj_meshes/link3_vis/link3_vis_3.obj": {
+   "size": 571618,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link3_vis/link3_vis_3.obj"
+  },
+  "panda/obj_meshes/link4_vis/link4_vis_0.obj": {
+   "size": 99644,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link4_vis/link4_vis_0.obj"
+  },
+  "panda/obj_meshes/link4_vis/link4_vis_1.obj": {
+   "size": 3608854,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link4_vis/link4_vis_1.obj"
+  },
+  "panda/obj_meshes/link4_vis/link4_vis_2.obj": {
+   "size": 566926,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link4_vis/link4_vis_2.obj"
+  },
+  "panda/obj_meshes/link4_vis/link4_vis_3.obj": {
+   "size": 80397,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link4_vis/link4_vis_3.obj"
+  },
+  "panda/obj_meshes/link5_vis/link5_vis_0.obj": {
+   "size": 907061,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link5_vis/link5_vis_0.obj"
+  },
+  "panda/obj_meshes/link5_vis/link5_vis_1.obj": {
+   "size": 45788,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link5_vis/link5_vis_1.obj"
+  },
+  "panda/obj_meshes/link5_vis/link5_vis_2.obj": {
+   "size": 4535777,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link5_vis/link5_vis_2.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_0.obj": {
+   "size": 181786,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_0.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_1.obj": {
+   "size": 23299,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_1.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_10.obj": {
+   "size": 462054,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_10.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_11.obj": {
+   "size": 30999,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_11.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_12.obj": {
+   "size": 4214,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_12.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_13.obj": {
+   "size": 4327,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_13.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_14.obj": {
+   "size": 533553,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_14.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_15.obj": {
+   "size": 819438,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_15.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_16.obj": {
+   "size": 4284801,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_16.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_2.obj": {
+   "size": 10246,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_2.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_3.obj": {
+   "size": 15976,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_3.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_4.obj": {
+   "size": 18377,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_4.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_5.obj": {
+   "size": 15690,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_5.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_6.obj": {
+   "size": 16884,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_6.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_7.obj": {
+   "size": 2464,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_7.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_8.obj": {
+   "size": 6323,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_8.obj"
+  },
+  "panda/obj_meshes/link6_vis/link6_vis_9.obj": {
+   "size": 16367,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link6_vis/link6_vis_9.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_0.obj": {
+   "size": 1831721,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_0.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_1.obj": {
+   "size": 162840,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_1.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_2.obj": {
+   "size": 280928,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_2.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_3.obj": {
+   "size": 164977,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_3.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_4.obj": {
+   "size": 114146,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_4.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_5.obj": {
+   "size": 304295,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_5.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_6.obj": {
+   "size": 133885,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_6.obj"
+  },
+  "panda/obj_meshes/link7_vis/link7_vis_7.obj": {
+   "size": 1058189,
+   "repo_path": "robosuite/models/assets/robots/panda/obj_meshes/link7_vis/link7_vis_7.obj"
+  },
+  "panda/robot.xml": {
+   "size": 21368,
+   "repo_path": "robosuite/models/assets/robots/panda/robot.xml"
+  },
+  "textures/light-gray-floor-tile.png": {
+   "size": 73373,
+   "repo_path": "robosuite/models/assets/textures/light-gray-floor-tile.png"
+  },
+  "textures/light-gray-plaster.png": {
+   "size": 516639,
+   "repo_path": "robosuite/models/assets/textures/light-gray-plaster.png"
+  }
+ },
+ "objects": {
+  "alphabet_soup/alphabet_soup.xml": {
+   "size": 5812,
+   "asset_rel": "stable_hope_objects/alphabet_soup/alphabet_soup.xml"
+  },
+  "alphabet_soup/alphabet_soup_col.obj": {
+   "size": 20622,
+   "asset_rel": "stable_hope_objects/alphabet_soup/alphabet_soup_col.obj"
+  },
+  "alphabet_soup/texture_map.png": {
+   "size": 1138366,
+   "asset_rel": "stable_hope_objects/alphabet_soup/texture_map.png"
+  },
+  "alphabet_soup/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/alphabet_soup/textured.mtl"
+  },
+  "alphabet_soup/textured.obj": {
+   "size": 2360661,
+   "asset_rel": "stable_hope_objects/alphabet_soup/textured.obj"
+  },
+  "alphabet_soup/visual/textured_vis.msh": {
+   "size": 1496788,
+   "asset_rel": "stable_hope_objects/alphabet_soup/visual/textured_vis.msh"
+  },
+  "basket/basket.mtl": {
+   "size": 235,
+   "asset_rel": "stable_scanned_objects/basket/basket.mtl"
+  },
+  "basket/basket.obj": {
+   "size": 7049522,
+   "asset_rel": "stable_scanned_objects/basket/basket.obj"
+  },
+  "basket/basket.xml": {
+   "size": 2167,
+   "asset_rel": "stable_scanned_objects/basket/basket.xml"
+  },
+  "basket/basket_col.obj": {
+   "size": 4642,
+   "asset_rel": "stable_scanned_objects/basket/basket_col.obj"
+  },
+  "basket/texture.png": {
+   "size": 11112400,
+   "asset_rel": "stable_scanned_objects/basket/texture.png"
+  },
+  "basket/visual/basket_vis.msh": {
+   "size": 7170136,
+   "asset_rel": "stable_scanned_objects/basket/visual/basket_vis.msh"
+  },
+  "bbq_sauce/bbq_sauce.mtl": {
+   "size": 259,
+   "asset_rel": "stable_hope_objects/bbq_sauce/bbq_sauce.mtl"
+  },
+  "bbq_sauce/bbq_sauce.obj": {
+   "size": 1750112,
+   "asset_rel": "stable_hope_objects/bbq_sauce/bbq_sauce.obj"
+  },
+  "bbq_sauce/bbq_sauce.xml": {
+   "size": 1680,
+   "asset_rel": "stable_hope_objects/bbq_sauce/bbq_sauce.xml"
+  },
+  "bbq_sauce/hope_bbq_coll.obj": {
+   "size": 9280,
+   "asset_rel": "stable_hope_objects/bbq_sauce/hope_bbq_coll.obj"
+  },
+  "bbq_sauce/texture_map.png": {
+   "size": 2089204,
+   "asset_rel": "stable_hope_objects/bbq_sauce/texture_map.png"
+  },
+  "bbq_sauce/visual/bbq_sauce_vis.msh": {
+   "size": 1737736,
+   "asset_rel": "stable_hope_objects/bbq_sauce/visual/bbq_sauce_vis.msh"
+  },
+  "butter/butter.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/butter/butter.mtl"
+  },
+  "butter/butter.obj": {
+   "size": 2446598,
+   "asset_rel": "stable_hope_objects/butter/butter.obj"
+  },
+  "butter/butter.xml": {
+   "size": 1053,
+   "asset_rel": "stable_hope_objects/butter/butter.xml"
+  },
+  "butter/hope_butter_coll.obj": {
+   "size": 956,
+   "asset_rel": "stable_hope_objects/butter/hope_butter_coll.obj"
+  },
+  "butter/texture_map.png": {
+   "size": 3158511,
+   "asset_rel": "stable_hope_objects/butter/texture_map.png"
+  },
+  "butter/visual/butter_vis.msh": {
+   "size": 1554676,
+   "asset_rel": "stable_hope_objects/butter/visual/butter_vis.msh"
+  },
+  "chocolate_pudding/chocolate_pudding.xml": {
+   "size": 1065,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/chocolate_pudding.xml"
+  },
+  "chocolate_pudding/chocolate_pudding_col.obj": {
+   "size": 984,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/chocolate_pudding_col.obj"
+  },
+  "chocolate_pudding/texture_map.png": {
+   "size": 3334239,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/texture_map.png"
+  },
+  "chocolate_pudding/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/textured.mtl"
+  },
+  "chocolate_pudding/textured.obj": {
+   "size": 3069329,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/textured.obj"
+  },
+  "chocolate_pudding/visual/textured_vis.msh": {
+   "size": 1949848,
+   "asset_rel": "stable_hope_objects/chocolate_pudding/visual/textured_vis.msh"
+  },
+  "cream_cheese/cream_cheese.mtl": {
+   "size": 259,
+   "asset_rel": "stable_hope_objects/cream_cheese/cream_cheese.mtl"
+  },
+  "cream_cheese/cream_cheese.obj": {
+   "size": 1593380,
+   "asset_rel": "stable_hope_objects/cream_cheese/cream_cheese.obj"
+  },
+  "cream_cheese/cream_cheese.xml": {
+   "size": 1550,
+   "asset_rel": "stable_hope_objects/cream_cheese/cream_cheese.xml"
+  },
+  "cream_cheese/hope_cream_cheese_coll.obj": {
+   "size": 962,
+   "asset_rel": "stable_hope_objects/cream_cheese/hope_cream_cheese_coll.obj"
+  },
+  "cream_cheese/texture_map.png": {
+   "size": 3071899,
+   "asset_rel": "stable_hope_objects/cream_cheese/texture_map.png"
+  },
+  "cream_cheese/visual/cream_cheese_vis.msh": {
+   "size": 1753612,
+   "asset_rel": "stable_hope_objects/cream_cheese/visual/cream_cheese_vis.msh"
+  },
+  "ketchup/ketchup.xml": {
+   "size": 3656,
+   "asset_rel": "stable_hope_objects/ketchup/ketchup.xml"
+  },
+  "ketchup/ketchup_col.obj": {
+   "size": 11493,
+   "asset_rel": "stable_hope_objects/ketchup/ketchup_col.obj"
+  },
+  "ketchup/texture_map.png": {
+   "size": 1898296,
+   "asset_rel": "stable_hope_objects/ketchup/texture_map.png"
+  },
+  "ketchup/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/ketchup/textured.mtl"
+  },
+  "ketchup/textured.obj": {
+   "size": 2628402,
+   "asset_rel": "stable_hope_objects/ketchup/textured.obj"
+  },
+  "ketchup/visual/textured_vis.msh": {
+   "size": 1677796,
+   "asset_rel": "stable_hope_objects/ketchup/visual/textured_vis.msh"
+  },
+  "milk/collision/textured_ch.stl": {
+   "size": 64684,
+   "asset_rel": "stable_hope_objects/milk/collision/textured_ch.stl"
+  },
+  "milk/milk.xml": {
+   "size": 1778,
+   "asset_rel": "stable_hope_objects/milk/milk.xml"
+  },
+  "milk/milk_col.obj": {
+   "size": 3791,
+   "asset_rel": "stable_hope_objects/milk/milk_col.obj"
+  },
+  "milk/texture_map.png": {
+   "size": 3384036,
+   "asset_rel": "stable_hope_objects/milk/texture_map.png"
+  },
+  "milk/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/milk/textured.mtl"
+  },
+  "milk/textured.obj": {
+   "size": 2485070,
+   "asset_rel": "stable_hope_objects/milk/textured.obj"
+  },
+  "milk/visual/textured_vis.msh": {
+   "size": 1578328,
+   "asset_rel": "stable_hope_objects/milk/visual/textured_vis.msh"
+  },
+  "orange_juice/collision/textured_ch.stl": {
+   "size": 64684,
+   "asset_rel": "stable_hope_objects/orange_juice/collision/textured_ch.stl"
+  },
+  "orange_juice/orange_juice.xml": {
+   "size": 1786,
+   "asset_rel": "stable_hope_objects/orange_juice/orange_juice.xml"
+  },
+  "orange_juice/orange_juice_col.obj": {
+   "size": 3801,
+   "asset_rel": "stable_hope_objects/orange_juice/orange_juice_col.obj"
+  },
+  "orange_juice/texture_map.png": {
+   "size": 3637784,
+   "asset_rel": "stable_hope_objects/orange_juice/texture_map.png"
+  },
+  "orange_juice/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/orange_juice/textured.mtl"
+  },
+  "orange_juice/textured.obj": {
+   "size": 3398580,
+   "asset_rel": "stable_hope_objects/orange_juice/textured.obj"
+  },
+  "orange_juice/visual/textured_vis.msh": {
+   "size": 2152672,
+   "asset_rel": "stable_hope_objects/orange_juice/visual/textured_vis.msh"
+  },
+  "salad_dressing/salad_dressing.xml": {
+   "size": 4379,
+   "asset_rel": "stable_hope_objects/salad_dressing/salad_dressing.xml"
+  },
+  "salad_dressing/salad_dressing_col.obj": {
+   "size": 14516,
+   "asset_rel": "stable_hope_objects/salad_dressing/salad_dressing_col.obj"
+  },
+  "salad_dressing/texture_map.png": {
+   "size": 2721594,
+   "asset_rel": "stable_hope_objects/salad_dressing/texture_map.png"
+  },
+  "salad_dressing/textured.mtl": {
+   "size": 48,
+   "asset_rel": "stable_hope_objects/salad_dressing/textured.mtl"
+  },
+  "salad_dressing/textured.obj": {
+   "size": 3329104,
+   "asset_rel": "stable_hope_objects/salad_dressing/textured.obj"
+  },
+  "salad_dressing/visual/textured_vis.msh": {
+   "size": 2117896,
+   "asset_rel": "stable_hope_objects/salad_dressing/visual/textured_vis.msh"
+  },
+  "tomato_sauce/texture_map.png": {
+   "size": 2451651,
+   "asset_rel": "stable_hope_objects/tomato_sauce/texture_map.png"
+  },
+  "tomato_sauce/textured.mtl": {
+   "size": 50,
+   "asset_rel": "stable_hope_objects/tomato_sauce/textured.mtl"
+  },
+  "tomato_sauce/textured.obj": {
+   "size": 4935386,
+   "asset_rel": "stable_hope_objects/tomato_sauce/textured.obj"
+  },
+  "tomato_sauce/tomato_sauce.xml": {
+   "size": 6520,
+   "asset_rel": "stable_hope_objects/tomato_sauce/tomato_sauce.xml"
+  },
+  "tomato_sauce/tomato_sauce_col.obj": {
+   "size": 23679,
+   "asset_rel": "stable_hope_objects/tomato_sauce/tomato_sauce_col.obj"
+  },
+  "tomato_sauce/visual/textured_vis.msh": {
+   "size": 3087520,
+   "asset_rel": "stable_hope_objects/tomato_sauce/visual/textured_vis.msh"
+  }
+ },
+ "ur5e_meshes_obj": {
+  "meshes/base_0.obj": {
+   "size": 556543,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/base_0.obj"
+  },
+  "meshes/base_1.obj": {
+   "size": 638415,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/base_1.obj"
+  },
+  "meshes/forearm_0.obj": {
+   "size": 1691648,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_0.obj"
+  },
+  "meshes/forearm_1.obj": {
+   "size": 76202,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_1.obj"
+  },
+  "meshes/forearm_2.obj": {
+   "size": 932534,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_2.obj"
+  },
+  "meshes/forearm_3.obj": {
+   "size": 1095775,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_3.obj"
+  },
+  "meshes/shoulder_0.obj": {
+   "size": 2947794,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_0.obj"
+  },
+  "meshes/shoulder_1.obj": {
+   "size": 569646,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_1.obj"
+  },
+  "meshes/shoulder_2.obj": {
+   "size": 2440344,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_2.obj"
+  },
+  "meshes/upperarm_0.obj": {
+   "size": 156252,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_0.obj"
+  },
+  "meshes/upperarm_1.obj": {
+   "size": 1090164,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_1.obj"
+  },
+  "meshes/upperarm_2.obj": {
+   "size": 3677923,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_2.obj"
+  },
+  "meshes/upperarm_3.obj": {
+   "size": 5346165,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_3.obj"
+  },
+  "meshes/wrist1_0.obj": {
+   "size": 278871,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_0.obj"
+  },
+  "meshes/wrist1_1.obj": {
+   "size": 2470967,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_1.obj"
+  },
+  "meshes/wrist1_2.obj": {
+   "size": 1657638,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_2.obj"
+  },
+  "meshes/wrist2_0.obj": {
+   "size": 846741,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_0.obj"
+  },
+  "meshes/wrist2_1.obj": {
+   "size": 2156900,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_1.obj"
+  },
+  "meshes/wrist2_2.obj": {
+   "size": 2141392,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_2.obj"
+  },
+  "meshes/wrist3.obj": {
+   "size": 211390,
+   "genesis_rel": "genesis/assets/xml/universal_robots_ur5e/assets/wrist3.obj"
+  }
+ },
+ "robotiq_2f85_stl": {
+  "base.stl": {
+   "size": 1712484,
+   "menagerie_rel": "robotiq_2f85/assets/base.stl"
+  },
+  "base_mount.stl": {
+   "size": 1091784,
+   "menagerie_rel": "robotiq_2f85/assets/base_mount.stl"
+  },
+  "coupler.stl": {
+   "size": 89084,
+   "menagerie_rel": "robotiq_2f85/assets/coupler.stl"
+  },
+  "driver.stl": {
+   "size": 67084,
+   "menagerie_rel": "robotiq_2f85/assets/driver.stl"
+  },
+  "follower.stl": {
+   "size": 110484,
+   "menagerie_rel": "robotiq_2f85/assets/follower.stl"
+  },
+  "pad.stl": {
+   "size": 15084,
+   "menagerie_rel": "robotiq_2f85/assets/pad.stl"
+  },
+  "silicone_pad.stl": {
+   "size": 15084,
+   "menagerie_rel": "robotiq_2f85/assets/silicone_pad.stl"
+  },
+  "spring_link.stl": {
+   "size": 84884,
+   "menagerie_rel": "robotiq_2f85/assets/spring_link.stl"
+  }
+ },
+ "ur5e_meshes_stl_dupes": [
+  {
+   "name": "base.stl",
+   "from_robotiq": "base.stl"
+  },
+  {
+   "name": "base_mount.stl",
+   "from_robotiq": "base_mount.stl"
+  },
+  {
+   "name": "follower.stl",
+   "from_robotiq": "follower.stl"
+  },
+  {
+   "name": "pad.stl",
+   "from_robotiq": "pad.stl"
+  },
+  {
+   "name": "silicone_pad.stl",
+   "from_robotiq": "silicone_pad.stl"
+  }
+ ],
+ "_meta": {
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "robosuite_commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+  "mujoco_menagerie_commit": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+  "genesis_ref": "v1.5.0",
+  "libero_archive_url": "https://github.com/Lifelong-Robot-Learning/LIBERO/archive/8f1084e3132a39270c3a13ebe37270a43ece2a01.zip"
+ }
+}

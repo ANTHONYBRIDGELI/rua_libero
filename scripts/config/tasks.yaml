@@ -1,0 +1,119 @@
+# =============================================================================
+# 大模型控制机器人 demo —— 抓取放置任务定义
+# -----------------------------------------------------------------------------
+# 5 个任务:目标物体分别是 alphabet_soup / tomato_sauce / milk / butter / ketchup。
+# 每个任务包含目标物体、1-2 个干扰物以及一个静态(pin 住)的 basket。
+#
+# 坐标系与单位:
+#   * 世界系 / 米 / 弧度;机器人 UR5e 基座位于 (-0.6, 0.0, 0.0),地板 z=0。
+#   * objects.<category>.pos  : 物体自由关节原点的世界位置(已按 Genesis 物理 settle
+#                               校准到静止在地板上的稳定位姿)。
+#   * objects.<category>.quat_wxyz : 世界系四元数 [w,x,y,z](Genesis 约定)。
+#       竖立的瓶/罐/盒(LIBERO 原模型局部 +y 为长轴):Rx(+90°) 把长轴转到世界 +z;
+#       扁盒/酱油瓶(局部 +z 为长轴):保持单位四元数;
+#       再叠加 Rz(yaw_deg)。
+#   * yaw_deg : 记录生成 quat_wxyz 时使用的绕世界 z 轴偏航角(仅作可读说明,
+#               实际位姿以 quat_wxyz 为准)。
+#   * basket  : 位置约 (0, 0.25),pose 固定(固定基座实体/等效 pin 住),
+#               不会被机械臂撞飞; contain_region site 见
+#               assets/objects/basket/basket.xml:
+#               local pos=[0, 0, 0.07185], half_size=[0.06108, 0.06108, 0.06949]。
+# =============================================================================
+
+version: 1
+tasks:
+- task_id: pick_alphabet_soup
+  instruction: pick up the alphabet soup and place it in the basket
+  target: alphabet_soup
+  objects:
+    basket:
+      pos: [0.0, 0.25, 0.0]
+      quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    alphabet_soup:
+      pos: [0.09475, -0.11005, 0.03841]
+      quat_wxyz: [0.70665222, 0.70755351, -0.00232095, 0.00232143]
+      yaw_deg: 0
+    tomato_sauce:
+      pos: [-0.04525, -0.26005, 0.0384]
+      quat_wxyz: [0.70665967, 0.70754611, -0.00231378, 0.00231416]
+      yaw_deg: 0
+    bbq_sauce:
+      pos: [0.095, -0.26, 0.05464]
+      quat_wxyz: [1.0, 5.0e-08, 1.0e-07, -0.0]
+      yaw_deg: 0
+- task_id: pick_tomato_sauce
+  instruction: pick up the tomato sauce and place it in the basket
+  target: tomato_sauce
+  objects:
+    basket:
+      pos: [0.0, 0.25, 0.0]
+      quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    tomato_sauce:
+      pos: [-0.04525, -0.11005, 0.0384]
+      quat_wxyz: [0.70665967, 0.70754611, -0.00231378, 0.00231416]
+      yaw_deg: 0
+    milk:
+      pos: [0.095, -0.26, 0.06975]
+      quat_wxyz: [0.70710671, 0.70710695, -6.5e-07, 6.5e-07]
+      yaw_deg: 0
+    salad_dressing:
+      pos: [0.095, -0.11, 0.07272]
+      quat_wxyz: [0.70710772, 0.70710593, 1.92e-06, -1.92e-06]
+      yaw_deg: 0
+- task_id: pick_milk
+  instruction: pick up the milk and place it in the basket
+  target: milk
+  objects:
+    basket:
+      pos: [0.0, 0.25, 0.0]
+      quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    milk:
+      pos: [-0.045, -0.26, 0.06975]
+      quat_wxyz: [0.70710671, 0.70710695, -6.5e-07, 6.5e-07]
+      yaw_deg: 0
+    orange_juice:
+      pos: [0.095, -0.26, 0.06975]
+      quat_wxyz: [0.70710677, 0.70710689, 3.6e-07, -3.5e-07]
+      yaw_deg: 0
+    chocolate_pudding:
+      pos: [0.095, -0.11, 0.01308]
+      quat_wxyz: [1.0, 3.3e-07, 5.0e-08, 0.0]
+      yaw_deg: 0
+- task_id: pick_butter
+  instruction: pick up the butter and place it in the basket
+  target: butter
+  objects:
+    basket:
+      pos: [0.0, 0.25, 0.0]
+      quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    butter:
+      pos: [-0.045, -0.11, 0.00871]
+      quat_wxyz: [0.70710683, -5.2e-07, -3.9e-07, 0.70710683]
+      yaw_deg: 90
+    cream_cheese:
+      pos: [-0.045, -0.26, 0.00893]
+      quat_wxyz: [1.0, -3.5e-07, 4.0e-08, -0.0]
+      yaw_deg: 0
+    bbq_sauce:
+      pos: [0.095, -0.11, 0.05464]
+      quat_wxyz: [1.0, 4.0e-08, 1.0e-07, -0.0]
+      yaw_deg: 0
+- task_id: pick_ketchup
+  instruction: pick up the ketchup and place it in the basket
+  target: ketchup
+  objects:
+    basket:
+      pos: [0.0, 0.25, 0.0]
+      quat_wxyz: [1.0, 0.0, 0.0, 0.0]
+    ketchup:
+      pos: [0.095, -0.26, 0.07242]
+      quat_wxyz: [0.50000054, 0.49999937, 0.49999896, 0.50000119]
+      yaw_deg: 90
+    salad_dressing:
+      pos: [-0.045, -0.26, 0.07272]
+      quat_wxyz: [0.70710772, 0.70710593, 1.92e-06, -1.92e-06]
+      yaw_deg: 0
+    alphabet_soup:
+      pos: [0.09475, -0.11005, 0.03841]
+      quat_wxyz: [0.70665222, 0.70755351, -0.00232095, 0.00232143]
+      yaw_deg: 0
